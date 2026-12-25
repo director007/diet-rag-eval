@@ -1,0 +1,21 @@
+# --- Claude (generation + eval judge) ---
+anthropic>=0.80
+
+# --- embeddings ---
+voyageai>=0.3
+
+# --- PDF extraction ---
+pypdf>=5.1          # prose text
+pdfplumber>=0.11    # tables
+
+# --- retrieval ---
+numpy>=2.1
+chromadb>=0.5       # persistent vector store (M2 stage 2)
+rank-bm25>=0.2.2    # keyword search (M9 hybrid)
+
+# --- UI ---
+streamlit>=1.40
+
+# --- misc ---
+python-dotenv>=1.0
+tiktoken>=0.8       # token counting for chunk sizing

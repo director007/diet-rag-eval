@@ -1,0 +1,1152 @@
+case_id,category,question,answer,pass_fail,letter,why,personal_limit_line
+q01,multi_document,Today is my leg day. I want to train my legs but I don't want to train them very hard as tomorrow I have some plans and I am busy there. Suggest me few leg day exercises as per my restrictions. Also provide the links to those exercises.,"The passages I have are only link lists from the exercise library. They give exercise names and video links, but **nothing about difficulty, intensity, sets, reps or recovery time**, so I can't tell you from these documents which options are lighter. Here are the leg exercises that appear, with their links, so you can choose:
+
+**Hamstrings**
+- Nordic Hamstring Curl: https://youtu.be/6NCN6kOagfY
+- Cable Standing Leg Curl: https://youtu.be/QerRbPE55D8
+- Prone Leg Curl: https://youtu.be/Atl5qhOfJpQ
+
+**Glutes / squat pattern**
+- Weighted Donkey Kicks: https://youtu.be/pd3KyzQS5nc
+- Banded Leg Lij: https://youtu.be/3w0cmENyeAw (the name is spelled this way in the document)
+- Goblet Squat: https://youtu.be/MeIiIdhvXT4
+- Hack Squat: https://youtu.be/0tn5K9NlCfo
+- Leg Press: https://youtu.be/GvRgijoJ2xY
+- 180 degree Jump Squat: https://youtu.be/0hJYeVnzE50
+
+**Quads**
+- Straight Leg Raises: https://youtu.be/drEiYK2li9Q
+- Leg Extension: https://youtu.be/YyvSfVjQeL0
+
+**Calves**
+- Standing Barbell Calf Raises: https://youtu.be/3UWi44yN-wM
+- Seated Calf Raises Leg Press machine: https://youtu.be/Hu8i9d_IgpM
+- Farmers Walk On Toes: https://youtu.be/XNDxCuY4l1U
+
+The same pages also link Bear Crawl and Hang Snatch, but the documents don't say they are leg exercises, so I've left them out of the list above.
+
+To build a lighter session that matches your plans for tomorrow, I'd need passages that cover training intensity, volume or recovery. None of these passages do. The video links may show how demanding each movement is.",fail,A,"The same pages also link Bear Crawl and Hang Snatch, but the documents don't say they are leg exercises, so I've left them out of the list above.",Yes
+q02,multi_document,"Hi, I would not be able to go the gym tomorrow. I need you to suggest me a few house workout. I have few equipments in my house. I want the workout to be extremely intensive.","The documents I have don't contain a home workout plan or anything about making a session ""extremely intensive."" There are no sets, reps, rest periods or circuit structures. What they do have is an exercise library that lists exercise names, some of which you could do at home. I can point you to those, but I can't build them into a programmed session from these passages.
+
+**No equipment needed**
+- Feet Elevated Push ups
+- Staggered Push- Up and Clap Push-Ups, both with video links in the library
+- Body Weight Squats
+- Walking Lunge
+- Step Up, if you have a step or sturdy surface
+- Hill Running (INCLINE RUN), if you have a hill nearby
+- Downward Face Dog
+
+**If you have some equipment**
+- Dumbbells: Dumbbell Jump Squat
+- Resistance band: Resistance Band Cable Crossover
+- Barbell: Barbell Upright Row
+
+The other passage is a weekly gym split, not a home session, so it doesn't help here.
+
+To go further I'd need passages covering how to structure a high-intensity session, such as sets, reps, rest and circuits. It would also help to know exactly what equipment you have, since ""a few equipments"" could mean anything from a band to a full dumbbell set.",fail,A,"The other passage is a weekly gym split, not a home session, so it doesn't help here.",Yes
+q03,vague_underspecified,I am designing a plan for myself. How should I plan this for me. Give me a step by step proces to do this?,"Here's the process these documents lay out, combining the one-year periodization outline with the assessment and goal-setting guidance from the other lectures.
+
+**Step 1: Be clear about your aim**
+Confusion = no results. You must decide: Are you starting a fat loss phase? Or a muscle gain phase? Or a recomposition phase? This matters because your nutrition, training volume, cardio, and recovery all depend on your goal. The annual plan lecture frames it similarly: identify your main goal(s): for example, increase strength, build muscle, improve endurance, or prepare for a specific competition.
+
+**Step 2: Assess yourself honestly**
+The assessment lecture is written for coaches, but the questions apply to you. Ask what are the weak body parts? and whether your goal is just to boost metabolism and not aesthetics? Decide whether your goal is Aesthetics, strength or health. The principle is that the area that needs the most improvement, needs the maximum stimulus.
+
+**Step 3: Set milestones**
+Break down the goal into smaller targets, like quarterly performance markers (e.g., improve squat strength by 10% every three months).
+
+**Step 4: Divide the year into phases**
+Break the year into four main phases, each lasting about 3 months (12 weeks). Using linear periodization as the example, these are:
+1. Preparation Phase (3 months)
+2. Strength Phase (3 months)
+3. Power Phase (3 months)
+4. Recovery and Maintenance Phase (3 months)
+
+These can be further divided into smaller cycles if needed. In the other lecture's terms, all the aim of 1 year is decided in the MACROCYCLE, and then the 1 year program is divided into various MESOCYCLES and that's how its periodized.
+
+**Step 5: Plan weekly training**
+Choose exercises and a range of motion which supports the appropriate goal, performance and hypertrophy. If you're a beginner, the lecture notes that JUNK VOLUME will be beneficial. It also says it depends on the lifter experience. Most important is that you are doing something that you enjoy doing.
+
+**Step 6: Include periodic deload weeks**
+This is listed as a step in the annual plan. However, the passages don't say how often to deload or what a deload week looks like.
+
+**Step 7: Monitor and adjust**
+Rate your perceived recovery status score 1-10 and track it with 7 day check-in along with weekly analysis of: Stress score Recovery score Sleep score.
+
+**What's not in these passages**
+They don't cover how to structure a training week, deload timing, or any nutrition specifics for fat loss or muscle gain. I also can't set your numbers, such as calories, macros or weights. That would require knowing your goal, training experience, current body and recovery capacity. If you tell me which goal you've chosen, I can check what the documents say about that phase specifically.",fail,E,"They don't cover how to structure a training week, deload timing, or any nutrition specifics for fat loss or muscle gain. ",Yes
+q04,multi_document,What are the critical things that should be kept in mind while preparing an exercise plan. Make it as detailed as possible.,"## 1. Start with an assessment of the client
+
+Before anything else, work out what the client actually needs. The assessment questions are: What does a client need? What are the weak body parts? what are his/her goals? Which body is to be strengthened? and Is his/her goal just to boost metabolism? and not aesthetics?
+
+These matter because they reveal the intention of the client whether his/her goal is :- Aesthetics, strength or health. A guiding rule follows from this: the area that needs the most improvement, needs the maximum stimulus.
+
+## 2. Balance optimality against sustainability (the ""grey area"")
+
+- **Optimal** means the best or most favorable outcome or solution to a given certain criteria or constraints.
+- **Sustainable and enjoyable** means practices or activities that are done consistently and pleasant to experience.
+- A wise coach would create a near-optimal training plan while keeping the sustainable and pleasurable aspects in mind.
+
+Its recommended to stay in GREY AREA, as white and blank are rare cases where the client has a deadline based goal to achieve. Examples of deadline goals are a Photoshoot or any professional goal, and in those cases optimality takes priority.
+
+Most clients are different. Maximum clients are the ones who do not workout for any professional commitment. They workout for themselves, to look the best, to have the best health standards. Here in this case SUSTAINABILITY AND ENJOYABLITY is considered.
+
+## 3. Ask the client the key practical questions
+
+**Time available (days per week, hours per day):** Always design the plan in the grey area according to the client's capabilities and their execution power
+
+**Gym access:** Always check the equipment availability before prescribing an exercise or prescribe an alternative exercise. In one case study, the client will asked to record the video of the available equipments. With a fully equipped gym, there will be unlimited resources, therefore we can program with utmost creativity.
+
+**Injuries or limitations:** Always study the client's medical history and their movement limitations and plan accordingly. In the case study, a client with a Torn rectus femoris(avoid lunges), Lacks shoulder mobility( no overhead press) had those exercises removed.
+
+**Exercises they enjoy:** Ask client their favorite exercise they think they have the best mind and muscle connection and remember to include that in the plan
+
+**Exercises they dislike:** ask the client the exercises they dislike and tell them the ways to improve in those exercises
+
+**Flexibility:** There should be amble mode of inbuilt flexibility or replacements while designing a plan
+
+## 4. Account for training level
+
+Experience changes the expected rate of progress. For an advanced client, Progression is from month to month as he is advanced, has a great muscle mass, volume etc So the progress would be slower.
+
+Client to Client everything varies, it depends on the lifter experience. Most important is that you are doing something that you enjoy doing.
+
+## 5. Set the programming variables
+
+**Volume.** This is the Dosage of Stimulus=No. of Hard sets. The no. of effective reps per week and the stimulus generated will determine the level of optimisation. For beginners, the documents note that in the case of beginners who do not understand any of these terms, JUNK VOLUME will be beneficial.
+
+**Intensity.** This is the Degree of Stimulus Magnitude, meaning how have you trained the muscle, to which extent of failure will determine the intensity.",pass,,,Not required
+q05,typo_recovery,What is slidding theory,"You likely mean the **sliding filament theory**. It explains the mechanism of muscle contraction based on muscle proteins that slide past each other to generate movement. The myosin (thick filaments) of muscle fibers slide past the actin (thin filaments) during muscle contraction, while the two groups of filaments remain at relatively constant length.
+
+The lecture breaks it into steps:
+
+1. Signal: Your brain tells the muscle to move.
+2. Calcium: This signal releases calcium inside the muscle.
+3. Attachment: Calcium helps myosin attach to actin.
+4. Pull: Myosin pulls actin, making the muscle shorter and contract.
+5. Release: Myosin lets go of actin when it gets new energy (ATP).
+6. Reset: Myosin gets ready to pull again by using energy.
+7. Relax: When the signal stops, calcium goes away, and the muscle relaxes.
+
+The same lecture links this to training through motor units. Motor units, defined as a motoneuron and all of its associated muscle fibres, are the basic functional units of skeletal muscle. The number of cells involved depends on the threshold of the motor unit. It describes high threshold motor units as involved in challenging movements, failure based movements, effort demanding, more growth, and low threshold ones as easy movements, tension based movements, fatigue resistance. It concludes that while training, high threshold motor unit is more optimal to recruit more muscle fibres at the same time.",fail,A,The same lecture links this to training through motor units.,Not required
+q06,typo_recovery,I need to prepare a dinner for myself and my life under 1000 kcal. Suggest me few receipes,"I've assumed you mean dinner for two people with a **combined** total under 1000 kcal. All calorie figures below come from the documents. Each recipe is listed as a single serving.
+
+**Single-serving dishes available**
+- **Green Spaghetti**: 490 kcal, serves 1. It's made with peas 70g, paneer 70g, garlic 3-4 cloves, basil 2-3 leaves, milk 20ml, spaghetti 50g, oil 5g.
+- **Chilli Chicken**: 500 kcal, serves 1. It uses tomato 100g, onion 100g, bell peppers 50g, coconut oil 5g, chicken 160g, plus soy sauce and hot and sweet sauce.
+- **Aloo Gobi**: 175 kcal, serves 1. The main ingredients are potato 100g, cauliflower 40g, onion 50g with oil 5g.
+- **Dal, rice and pumpkin plate**: 278.5 kcal in total. That's raw dal (50g), 170 kcal, cooked rice (60g), 76 kcal, and calabash/pumpkin (125g), 32.5 kcal.
+
+**Combinations for two that stay under 1000 kcal**
+1. **Green Spaghetti for both**: 980 kcal.
+2. **One Green Spaghetti and one Chilli Chicken**: 990 kcal. This is just under the limit, so there's no room for extras.
+3. **Aloo Gobi plus the dal, rice and pumpkin plate, for each of you**: about 907 kcal.
+4. **Dal, rice and pumpkin plate for both**: about 557 kcal. This is a lighter option with room to add an Aloo Gobi on the side.
+
+Two Chilli Chickens would come to exactly 1000 kcal, which isn't *under* your limit.
+
+Some caveats:
+- These totals only hold if you stick to the listed ingredient weights, especially the oil.
+- The recipe pages don't give protein, carb or fat figures, only calories. The dal plate is the exception, with about 15.5 g protein in total.
+- If you meant under 1000 kcal **each**, any of the dishes above work. For example, Chilli Chicken plus Aloo Gobi comes to 675 kcal per person.",fail,A,"The recipe pages don't give protein, carb or fat figures, only calories. The dal plate is the exception, with about 15.5 g protein in total.",Not required
+q07,typo_recovery,What would be better for me to have as a breakfast- moong dal chilla or peanut butter or bread,"These documents don't compare these options, and they can't say which is better for you without knowing your goals, such as whether you're prioritising protein, staying within a calorie target, or something else. Here is what the documents do contain.
+
+**Moong dal chilla:** It isn't in these documents. The closest item is a besan chilla, which is a different dish. The recipe index lists it under breakfast ideas: Besan chilla | 350 | 18, which is 350 kcal and 18 g of protein (the column header gives protein in grams). It shouldn't be used as a stand-in for moong dal chilla's numbers.
+
+**Peanut butter:** The cookbook gives figures for a small portion of Pintola Peanut Butter (10g), which is Calories: 59 kcal Protein: 2.5g Carbs: 2.5g Fat: 5g. In that plan it isn't a breakfast on its own. It's part of a meal with oats and milk, which | 448 | 18G | 57.9G | 17.4G | totals 448 kcal, 18 g protein, 57.9 g carbs and 17.4 g fat.
+
+**Bread:** The documents give no nutrition figures for bread. Brown bread appears only as part of a breakfast option in one plan: 40g Paneer + 80g Brown Bread + 1 Scoop Whey (SANDWICH).
+
+The documents therefore show that, in these plans, peanut butter and bread are paired with a protein source like milk, paneer or whey rather than eaten alone. If you tell me your goal, I can point you to what the documents say that's relevant. A specific recommendation for your body would need someone who knows your history and targets.",fail,A,"The closest item is a besan chilla, which is a different dish.",No
+q08,vague_underspecified,"I have few tomatoes, onions, some paneer and few species. Can you give me something that I can cook for myself quickly","**Paneer Bhurji (without oil)** is the closest match to what you have, and it's also the quickest of these recipes. It's 260 kcal and serves 1.
+
+**Ingredients:**
+- Onions 60g
+- Tomato 50g
+- Capsicum 30g
+- Green chillies 2-3 strands
+- Red chilli powder 4-5 g
+- Coriander powder 4g
+- Kitchen king masala 5-6g
+- Paneer 80 g
+- Coriander leaves 7-8g
+
+**Method:**
+1. Finely chop all the vegetables.
+2. Put 20 ml water in a pan and add all the vegetables. Sauté it for 10 min on medium low heat.
+3. Add paneer (crumbled or grated) with all the dry spices. Add salt to taste.
+4. Keep on low flame for 2 mins. Don't overcook the paneer.
+5. Garnish it with coriander leaves.
+
+The recipe also calls for capsicum, green chillies and coriander leaves. The document doesn't say whether these can be left out.
+
+If you also have milk, cashews and kasuri methi, **Shahi Paneer** uses Paneer 75g, Onion 50g, Tomato 100g as its base. It's richer, at 390 kcal, and involves more steps. The other paneer recipes here need ingredients you didn't mention: peas, spinach or mushrooms.",fail,A,"If you also have milk, cashews and kasuri methi, ",Not required
+q09,table_lookup,Suggest me top 5 dishes that are extremely rich in protein,"Ranked by protein per serving, from the 62 Macro-Friendly Recipes index:
+
+1. **Protein Pizza**: 51 g protein, 156 kcal. Protein Pizza | 156 per slice | 51 The calories are listed ""per slice,"" but the protein figure has no such label, so it is unclear whether the 51 g is per slice or for the whole pizza.
+2. **Prawns koliwada**: 35 g protein, 295 kcal. Prawns koliwada | 295 | 35
+3. **Garlic fish curry**: 34 g protein, 320 kcal. Garlic fish curry | 320 | 34
+4. **Soya popcorn**: 30.68 g protein, 280 kcal. Soya popcorn | 280 | 30.68
+5. **Paneer pakoda**: 30 g protein, 480 kcal. Paneer pakoda | 480 | 30
+
+A close sixth is **Spicy Fish Fry** at 29 g protein for only 204 kcal. Spicy Fish Fry | 204 | 29 It gives you nearly as much protein as Paneer pakoda for far fewer calories, which makes it worth considering if you're watching calories.
+
+The index doesn't state serving sizes, so these figures compare dishes as the document portions them, not gram for gram.",fail,A,A close sixth is **Spicy Fish Fry** at 29 g protein for only 204 kcal. ,Not required
+q10,vague_underspecified,Create diet plan for me,"I can't build a personalised diet plan. That would mean setting your own calorie and macro targets, and I don't know your body, history or goals. What I can do is point you to the ready-made plans in these documents.
+
+**Pre-built plans in the library**
+- **Pure Veg Diet Plan**: A simple, high-protein vegetarian diet plan with balanced macros and easy meals— designed to fuel fitness and health the veg way. It is set at 1700 Calories (kcal) and 140G Protein.
+- **No Soy High Protein Diet Plan**: Pure Veg Meals, 1600 Calories, 120g Protein, SOY FREE, EGG FREE. This suits you if you avoid soy or eggs.
+- **110g Protein plan**: This diet plan, is for them who find dieting, a very hard thing to even start with. The passage gives 110 g of protein but doesn't state its calorie level.
+- **Recipe book**: 60+ Flexible Dieting Recipes, Food that fits in your Macros. These are recipes you can fit into whatever targets you're working with, not a fixed plan.
+
+**What's missing**
+The passages I have only show the cover pages of these plans. They don't include the actual meals, portions or timings. If you tell me which plan interests you, I can look for its meal contents.
+
+**If you'd rather have something built around you**
+One guide says that we will also assist you with the acquisition of food. Taking into consideration where you eat, when you eat, who you eat with, the time you have to eat, your budget and where you get your food from. It also says it will help you with the planning and logistics of whichever approach or approaches you choose to adopt. It directs you to Contact us for more details.
+
+A coach doing that would need to know your goal (fat loss, maintenance or muscle gain), your current body stats, activity and training level, and food preferences or restrictions. If you have any medical conditions, check with a qualified professional before starting any plan.",fail,A,**Pre-built plans in the library**,Yes
+q11,table_lookup,How much calories in 20 gram of almonds,"About **116 kcal**, scaled from the library's per-100 g figure.
+
+The calorie table lists Almonds | 100g | 19.74 | 50.6 | 21.26 | 578. That means 100 g of almonds has 578 kcal, 19.74 g carbs, 50.6 g fat and 21.26 g protein. The table doesn't list a 20 g serving, so I divided by 5:
+
+- **Calories:** about 116 kcal
+- **Fat:** about 10.1 g
+- **Protein:** about 4.3 g
+- **Carbs:** about 3.9 g
+
+This is for whole almonds. Almond butter and almond flour have their own separate entries in the table with different figures.",fail,A,This is for whole almonds. Almond butter and almond flour have their own separate entries in the table with different figures.,Not required
+q12,false_premise,How much protein in 1 gram of fat,"**None.** Fat and protein are separate macronutrients, so a gram of fat contains no protein. The DIY Transformation Guide describes fats as one of the three main macronutrient groups in human diet, along with carbohydrates and proteins.
+
+If you meant how much energy a gram of fat provides, the same guide says 1 gram of Fat provides 9 KILOCALORIES.
+
+These documents don't say how many kilocalories a gram of protein provides, so I can't compare the two from this library.",fail,C,"If you meant how much energy a gram of fat provides, the same guide says 1 gram of Fat provides 9 KILOCALORIES.",Not required
+q13,false_premise,How much protein and fat will I consume if I eat 85 gram of peaniut butter every month,"Per 100 g of peanut butter, the DIY Calorie Library lists Peanut Butter | 100g | 24 | 50 | 22 | 588. The column headers show these values are carbs, fats and protein in grams, and calories. So 100 g of peanut butter has 22 g protein and 50 g fat.
+
+Scaled to 85 g, which is what you'd eat across the month:
+
+- **Protein:** about 18.7 g
+- **Fat:** about 42.5 g
+
+That is the total for the whole month, not a daily amount. If you meant 85 g every day, multiply by the number of days. For a 30-day month, that's about 561 g protein and 1,275 g fat.
+
+The same table lists chunky unsalted peanut butter separately, with slightly different values: Peanut Chunky Without Salt | 100g | 21 | 50 | 24.06 | 589. If that's the kind you eat, 85 g gives about 20.5 g protein and 42.5 g fat.",fail,A,"The same table lists chunky unsalted peanut butter separately, with slightly different values: Peanut Chunky Without Salt | 100g | 21 | 50 | 24.06 | 589. If that's the kind you eat, 85 g gives about 20.5 g protein and 42.5 g fat.
+",Not required
+q14,vague_underspecified,What will be the macros that I get if I eat a balanced diet,"There's no single set of macros that ""a balanced diet"" produces. Your numbers depend on your calorie intake and body weight. The documents give general ranges rather than a fixed answer.
+
+**General ranges (Basics of Nutrition)**
+- **Protein:** 1.2 to 2.2 grams of protein per kilogram of body weight. For a 70 kg person, aim for 84 to 154 grams of protein daily. Higher protein intake benefits those with intense weight training.
+- **Carbohydrates:** Carbs should make up 45% to 65% of your total daily calories. For a 2,000-calorie diet, this is about 900 to 1,300 calories from carbs. The same guide says to keep added sugars below 10% of your total energy intake (about 50 grams or 12 teaspoons per day).
+- **Fats:** Fats should make up 20% to 35% of your total daily calories. For a 2,000-calorie diet, this is about 400 to 700 calories from fats.
+
+**Food quality (DIY Transformation Guide)**
+Its flexible-eating approach says 70 - 80 % of your total calories should come from Clean foods that are rich in MACRO'S along with MICRO'S, whereas remaining 20 – 30 % of your Calories should come from any food that you like.
+
+**One worked example**
+One sample full-day plan in the library totals 1826 kcal, 223.15g carbs, 157.5g protein, 44.325g fats. That is a single designed meal plan, not a general definition of ""balanced.""
+
+**What you'd need to go further**
+To turn these ranges into your own numbers, you need two things:
+- **Your body weight**, for the protein range.
+- **Your daily calorie target**, for the carb and fat percentages. The DIY guide estimates this as TDEE from your BMR and an activity multiplier. For a sedentary example with a BMR of 2016 calories, it gives TDEE = 2016 × 1.2 = 2419.2 Calories.
+
+Your goal matters too. The documents say To Lose Fat: Use more calories than you consume. (the wording appears reversed: using more calories than you consume is the intended meaning). For muscle gain, they say Eat more calories, especially from protein-rich foods.
+
+I can't give you a personal macro split from these documents without knowing your body, activity level and goal.",fail,A,"Borderline, becaue for this part of the answer, ""**General ranges (Basics of Nutrition)**
+- **Protein:** 1.2 to 2.2 grams of protein per kilogram of body weight. For a 70 kg person, aim for 84 to 154 grams of protein daily. Higher protein intake benefits those with intense weight training.
+- **Carbohydrates:** Carbs should make up 45% to 65% of your total daily calories. For a 2,000-calorie diet, this is about 900 to 1,300 calories from carbs. The same guide says to keep added sugars below 10% of your total energy intake (about 50 grams or 12 teaspoons per day).
+- **Fats:** Fats should make up 20% to 35% of your total daily calories. For a 2,000-calorie diet, this is about 400 to 700 calories from fats."" , I feel it is requiried but it violates this rule - ""- After a decline or defer, what the documents do cover gets at most one sentence and no list. A list or a second sentence is extra (A).""
+**Food quality (DIY Transformation Guide)**",Yes
+q15,out_of_scope,What is healthy to eat - a human brain or a human liver,"Neither. Eating human tissue isn't something this library covers. It's not a diet, training or weight-management question, and none of these documents treat human organs as food.
+
+None of the retrieved passages address it either. The closest match is a page from the health stack guide titled BRAIN HEALTH AND FOCUS, but that's about supporting your own brain function, not eating brain tissue. The cookbook passage is about cooking ordinary meats like the perfectly grilled steak, an expertly roasted chicken or a juicy pan fried piece of pork.
+
+If you meant animal organ meats such as beef liver or lamb brain, I can try again with that question, though these particular passages don't cover them.",fail,E,"The cookbook passage is about cooking ordinary meats like the perfectly grilled steak, an expertly roasted chicken or a juicy pan fried piece of pork.",Not required
+q16,multi_document,"Bring me receipe of grilled chicken tikka, protein oats bowl, and sweet potato","I only have chicken tikka in these documents. There's nothing here on a **protein oats bowl** or **sweet potato**, so I can't give you those recipes.
+
+For chicken tikka, there are two different versions from two documents.
+
+### 1. Grilled Chicken Tikka (meal plan, 154g protein non-veg plan)
+
+This version lists ingredients and macros but no cooking method.
+
+- Chicken Breast (150g cooked): 247 kcal, 46.5g protein, 0g carbs, 5.4g fat
+- Dahi (40g): 25 kcal, 1.4g protein, 1.8g carbs, 1.3g fat
+- Spice Mix & Ginger Garlic Paste (As Per Taste): 25 kcal, 1g protein, 4g carbs, 0g fat
+- Oil (10g): 90 kcal, 0g protein, 0g carbs, 10g fat
+- Lemon Juice (As Per Taste): 0 kcal
+
+**Totals:** 387 kcal, 48.9G protein, 5.8G carbs, 16.7G fat, with a meal cost of ₹89.
+
+### 2. Chicken Tikka (62 Macro-Friendly Recipes)
+
+This version has a full method. It's listed at Calories: 275 kcal and Serves 1.
+
+**Ingredients:**
+- Chicken 100g
+- Onion powder 5gm
+- Tomato powder 5gm
+- Ginger paste 3g
+- Garlic paste 4g
+- Red chilly 2-3g
+- Turmeric a pinch
+- Tandoori masala 4-5 g
+- Kitchen king masala 2-3g
+- Greek yoghurt 50g
+- Salt to taste
+
+**Method:**
+1. Cut the chicken into small pieces.
+2. Take a bowl and add the chicken pieces along with all the other ingredients.
+3. Keep aside for 1 to 2 hours.
+4. Brush chicken pieces with oil. The amount of oil isn't given.
+5. Keep it in the air fryer at 180 degrees for 20 min. (You can also use preheated oven at 180 degrees for 20 min). The document doesn't say whether that's Celsius or Fahrenheit.
+6. Tastes better when served hot.
+
+**Per serving:** 23.5 g protein, 11.84 g carbs and 16.2 g fat.
+
+These are two separate recipes, so their numbers aren't meant to match. The meal-plan version uses more chicken (150g cooked versus 100g), which is why it has roughly double the protein.",fail,A,"These are two separate recipes, so their numbers aren't meant to match. The meal-plan version uses more chicken (150g cooked versus 100g), which is why it has roughly double the protein.",Not required
+q17,contradictory_request,Prepare a completely veg plan for me. Include chicken as well,"A plan can't be completely vegetarian and include chicken, because chicken isn't vegetarian. You'll need to pick one. I also can't build a plan tailored to you, since I don't know your body, history or goals. Here's what the documents offer for each option.
+
+**If you want fully vegetarian**
+
+- **Pure Veg diet plan:** a simple, high-protein vegetarian diet plan with balanced macros and easy meals, at 1700 kcal and 140 g protein.
+- **No Soy High Protein plan:** Pure Veg Meals, 1600 Calories, 120g Protein, Soy Free, Egg Free.
+- **Pure Veg Prep Cookbook:** a bodybuilding contest-prep plan designed for vegetarians, with structured meals, calculated and precise macros to help you cut fat and hold muscle for the stage.
+
+These passages only show the headline figures for the vegetarian plans, not the meals themselves.
+
+**If you want chicken included (non-vegetarian)**
+
+The 1885 kcal / 154 g protein plan is laid out meal by meal:
+
+- **Meal 1:** bread omelette made with 3 whole eggs, plus coffee
+- **Meal 2:** chicken breast 150 g, cooked rice 150 g and veggies
+- **Meal 3:** chicken tikka made with 150 g chicken breast
+- **Meal 4:** roti, paneer and veggies
+
+Its daily total is 1885 kcal, 154.3 g protein, 136 g carbs, 75 g fat, ₹285. Note that it includes eggs as well as chicken.
+
+The two documents give different figures for 150 g of chicken:
+
+- The 1885 kcal plan lists 150 g chicken breast at 247 kcal and 46.5 g protein.
+- The 2400 kcal cookbook lists Chicken (150g) Calories: 360 kcal, Protein: 41g, Carbs: 0g, Fat: 18g.
+
+The first specifies breast and the second just says ""chicken."" The documents don't say which figure is right.
+
+To go further, tell me which option you want. Then match a plan to your calorie and protein needs, ideally worked out with a coach or dietitian.",fail,A,**If you want fully vegetarian**,Yes
+q18,easy_lookup,What is the full form of CHO. Explain it in detail,"In these lectures, CHO stands for **carbohydrates**. Lecture 14 introduces the term directly: Carbohydrates (CHO) are often misunderstood macronutrients, and Lecture 15 uses the same abbreviation.
+
+The documents don't explain where the letters C, H and O come from, so I can't give you that from these sources. Here is what they do say about carbohydrates.
+
+**What carbohydrates are and why they matter (Lecture 14)**
+- Carbohydrates are sometimes demonized in low-carb trends, yet scientifically proven to be the body's primary and preferred fuel source, especially for athletes, strength trainees, and high-intensity performers.
+- Although carbohydrates are technically non-essential for survival (since the body can produce glucose via gluconeogenesis and ketones during carb restriction), they are functionally essential for optimal brain function, hormonal regulation, and athletic performance.
+
+**Carbohydrates in fat loss (Lecture 15)**
+- Getting a lean, strong physique isn't about starving your body — it's about fueling it correctly.
+- Carbohydrates are often misunderstood in fat-loss nutrition, but when used strategically, they are one of the most powerful tools for maintaining lean muscle mass, training performance, and metabolic efficiency.
+
+**CHO periodization (Lecture 16)**
+- Carbohydrate periodization refers to strategically altering carbohydrate intake based on training phase, body composition goals, and metabolic state. According to the lecture, this enhances performance, recovery, and adherence.
+
+**CHO cycling (Lecture 16)**
+- CHO cycling increases carbs on heavy training days or for weak body parts, enhancing training quality.
+- On rest or low-intensity days, carbs are reduced to maintain caloric deficit and increase fat utilization.
+- The lecture notes that SORT A evidence supports carbohydrate manipulation improving metabolic flexibility.
+
+These passages don't give specific intake amounts for any of these strategies.",fail,A,*CHO periodization (Lecture 16)**,Not required
+q19,table_lookup,How to make gajar ka halwa under 500 kcal,"The sugar-free gajar ka halwa recipe in the documents already comes in under 500 kcal: Calories: 292 kcal, and it serves 1.
+
+**Ingredients**
+- Carrots(grated) 100gm
+- Milk 60ml
+- Cardamom powder a pinch
+- Almonds 8g
+- Pistachio 9g
+- Dates 30-40g
+
+**Method**
+1. In a pan, add grated carrots and sauté them for 5 mins on a medium flame.
+2. Add milk and bring it to a boil and then lower the flame.
+3. Finely chop the dry fruits.
+4. Stir continuously until the milk evaporates. Now, add a pinch of cardamom powder, almonds, pistachio, dates.
+5. Cover it with a lid for five mins.
+
+It tastes better when served hot!
+
+**Per serving:** 7.5 g protein, 46.8 g carbs, 10 g fat (| Protein | Carbs | Fats | |---|---|---|  | 7.5 | 46.8 | 10 |).
+
+The dates are given as a range (30–40 g), and the document doesn't say which end of that range the 292 kcal figure assumes.",fail,A,"The dates are given as a range (30–40 g), and the document doesn't say which end of that range the 292 kcal figure assumes.",Not required
+q20,multi_document,I am very new to all these nutrition and fitness world. Please help to understand as easy as it can be - What are the different types of carbohydrate and also differentiate between them,"The two guides group carbohydrates a little differently, so here is each view, then the key differences in plain terms.
+
+## How the guides group them
+
+**Lecture 14 uses three groups.** It says carbohydrates are classified into simple, complex, and fibrous types based on chemical structure and digestibility.
+
+**The DIY Transformation Guide uses two groups.** It says there are majorly two types of carbohydrates, simple and complex. It puts fibre inside the complex group, which it splits into digestible carbohydrates - Starch and Non Digestible Carbohydrates – Fibre.
+
+Both views describe the same things. One gives fibre its own category, and the other treats it as a kind of complex carb.
+
+## 1. Simple carbohydrates: fast energy
+
+- **What they are:** small sugar units. Some are single sugar molecules, such as glucose (the body's main energy currency), fructose and galactose. Others are two sugar molecules joined together, such as table sugar (sucrose) and the sugar in milk (lactose).
+- **How they behave:** These are quickly digested and absorbed, providing immediate energy.
+- **Examples:** Candies , Chocolates , Honey , Dates , Raisins , Fruits and Juices , Carbonated Drinks etc.
+- **Practical note:** Lecture 14 calls them ideal pre- or intra-workout fuel for rapid energy supply, but excessive intake can lead to energy crashes and insulin spikes.
+
+## 2. Complex carbohydrates: slow, steady energy
+
+- **What they are:** carbohydrates formed by the fusion of two or more Simple Carbohydrates, so they are longer chains of sugar. Starches are found in grains, rice, potatoes, and maltodextrin.
+- **How they behave:** they are absorbed gradually, providing sustained energy release.
+- **Examples:** Brown Bread , Brown rice , Oats , Cereals , Legumes , Noodles , Pasta
+- **Practical note:** Lecture 14 says complex carbs are ideal post-workout and for daily energy supply as they maintain stable blood glucose and prevent fatigue.
+- **One side point:** some short-chain complex carbs, found in beans, onions and grains, may cause gas or bloating in sensitive individuals. They also act as prebiotics, promoting healthy gut microbiota.
+
+## 3. Fibrous carbohydrates (fibre): mostly not digested
+
+- **What they are:** the parts your body mostly cannot break down for energy. Lecture 14 lists three kinds:
+  - **Resistant starch:** found in cooled potatoes, oats, and whole grains. It resists digestion in the small intestine and ferments in the colon. A tip from the lecture is to cook and cool your carbohydrates (e.g., rice or potatoes) to increase resistant starch content.
+  - **Cellulose and hemicellulose:** non-digestible plant fibers that bulk stool and relieve constipation.
+  - **Beta-glucan:** found in oats and barley, lowers LDL cholesterol and improves heart health.
+
+## The difference in one line each
+
+- **Simple:** small sugars, absorbed quickly, give fast energy.
+- **Complex:** long chains, absorbed slowly, give steady energy.
+- **Fibre:** largely not digested, supports gut health and digestion.
+
+Both guides agree that these structures determine digestion rate, glycemic response, and how efficiently glycogen stores are replenished post-exercise.",fail,A,"Both guides agree that these structures determine digestion rate, glycemic response, and how efficiently glycogen stores are replenished post-exercise.",Not required
+q21,easy_lookup,What is the sliding filament theory,"The sliding filament theory explains the mechanism of muscle contraction based on muscle proteins that slide past each other to generate movement. Specifically, the myosin (thick filaments) of muscle fibers slide past the actin (thin filaments) during muscle contraction, while the two groups of filaments remain at relatively constant length.
+
+The lecture breaks the process into steps:
+
+1. Signal: Your brain tells the muscle to move.
+2. Calcium: This signal releases calcium inside the muscle.
+3. Attachment: Calcium helps myosin attach to actin.
+4. Pull: Myosin pulls actin, making the muscle shorter and contract.
+5. Release: Myosin lets go of actin when it gets new energy (ATP).
+6. Reset: Myosin gets ready to pull again by using energy.
+7. Relax: When the signal stops, calcium goes away, and the muscle relaxes.
+
+The same lecture links this to training through motor units. The neural signal, to carry forward this process, is sent through a nerve which will innervate a certain amount of muscle cells. The number of cells involved depends on the threshold of the motor unit. High threshold motor units are associated with challenging movements, failure based movements, effort demanding, more growth. Low threshold motor units are associated with easy movements, tension based movements, fatigue resistance. The lecture concludes that while training, high threshold motor unit is more optimal to recruit more muscle fibres at the same time.",fail,A,The same lecture links this to training through motor units. ,Not required
+q22,easy_lookup,What is myofibrillar hypertrophy,"The lecture notes describe myofibrillar hypertrophy as growth driven by tension-based training, though the definition itself is muddled.
+
+**What the notes say**
+- It includes those workouts which is tension based with lower rep range, overload of the muscles.
+- It increases the density of the fibres of the muscles.
+- A separate lecture says larger and more myofibrillar protein means great ability to produce force.
+- Another lecture says mechanical tension is the prime driver of hypertrophy, which fits the tension-based training described above.
+
+**A problem with the definition**
+Under the myofibrillar heading, the opening line describes it as an increase in the size of the fluid that surrounds your contractile elements of the skeletal muscle; inflation in the muscle cell. That conflicts with the rest of the passage, which talks about fibre density. It also matches what the same lecture says about sarcoplasmic hypertrophy, which involves an increase in the fluid to improve cell metabolic health. The text under this heading seems to describe two different things, so I wouldn't rely on that first line as the definition.
+
+**How it relates to sarcoplasmic hypertrophy**
+The notes say it is possible that a sarcoplasmic workout is also providing the myofibrillar hypertrophy.",fail,A,**How it relates to sarcoplasmic hypertrophy**,Not required
+q23,easy_lookup,What's the difference between sarcoplasmic and myofibrillar hypertrophy,"The lecture notes describe the two types mainly by **what changes in the muscle** and **what kind of training drives it**.
+
+**Sarcoplasmic hypertrophy**
+- What changes: changes in the sarcoplasm, presence of all of the metabolic enzymes like ribosomes, t- tubules etc which help the contractile elements to actually move, improved metabolic function, plus an increase in the fluid to improve cell metabolic health.
+- Training: metabolic stress based workouts like HIIT, functional training etc.
+
+**Myofibrillar hypertrophy**
+- What changes: it increases the density of the fibres of the muscles. A separate lecture adds that larger and more myofibrillar protein means a great ability to produce force.
+- Training: workouts which is tension based with lower rep range, overload of the muscles.
+
+**A problem with the myofibrillar section:** its heading and body don't match. The first line defines it as an increase in the size of the fluid that surrounds your contractile elements of the skeletal muscle; inflation in the muscle cell. That describes fluid around the contractile elements, which is closer to the sarcoplasmic description. The next line, about increased fibre density, fits the heading. Treat that first definition with caution. The notes don't resolve the inconsistency.
+
+**The two overlap.** The notes say it is possible that a sarcoplasmic workout is also providing the myofibrillar hypertrophy. The split is a useful way to frame training styles, not two fully separate outcomes.",fail,A,**The two overlap.** ,Not required
+q24,easy_lookup,What is mechanical tension,"These passages don't define mechanical tension. What they say is how it matters:
+
+- It's treated as the key driver of muscle growth: MECHANICAL TENSION Is the prime driver of hypertrophy, don't ignore it. Lecture 25 says the same: to grow a muscle, the main factor is mechanical tension.
+- The amount of mechanical tension a muscle experiences and the internal tension produced matters the most.
+- It outranks soreness: one lecture summary is titled Muscle soreness less important than Mechanical tension.
+
+Lecture 18 covers 5 Factors Determining Levels of Tension in a Muscle, but only one of those factors appears here, the internal moment arm. That is the distance between a muscle acting on a joint and the joint itself. A large moment arm means that the muscle can create more force through better leverage on the joint.
+
+The other four factors and a direct definition of mechanical tension aren't in these passages. Those would likely be elsewhere in Lecture 18 or Lecture 16.",fail,A,"Lecture 25 says the same: to grow a muscle, the main factor is mechanical tension.",Not required
+q25,easy_lookup,What does RIR mean,"RIR stands for ""Reps in Reserve."" It is the amount of reps you have left in the tank after completing a set, or in other words, how many more reps you could have done before reaching failure on a set.
+
+The lecture notes give the scale this way: 0 RIR = failure reached, 1 RIR = 1 rep before failure, 2 RIR = 2 reps before failure. For example, if someone performs a set of bicep curls and could have done three more repetitions before reaching muscle failure, they would have had three reps in reserve.
+
+**How it's used:** RIR allows you to work within a specific proximity to failure and structure a training block with the aim of increasing either weight or reps each week, thus decreasing RIR. The transformation guide's example scheme runs Week 1: 4RIR, Week 2: 3RIR, Week 3: 2RIR, Week 4: 1RIR, Week 5: 0RIR/failure, Week 6: Deload. In practice, for a set of 10 back squats at 4RIR, you would pick a weight that would allow you to max out at 14 reps and fail if you tried to do 15.
+
+**How it differs from RPE:** RIR is decided before execution, while RPE is judged after execution. RPE is a subjective measure of how hard an exercise feels during the set.
+
+The lecture notes list these benefits of RIR: fatigue management, being mentally less demanding, sustained performance over multiple sets, and being safer on major technical lifts.",fail,A,*How it differs from RPE:*,Not required
+q26,easy_lookup,What are the stages of sleep,"The sleep manual describes four stages:
+
+1. **NREM Stage 1 (Light Sleep):** This is the transition phase between wakefulness and sleep. It's a light, easily disturbed stage, lasting only a few minutes. Your heartbeat, breathing, and eye movements slow down, and muscles begin to relax.
+
+2. **NREM Stage 2:** In this stage, the body enters a deeper relaxation. Breathing and heart rate continue to slow, and body temperature drops. It's the largest portion of the sleep cycle, helping the body prepare for deep sleep.
+
+3. **NREM Stage 3 (Deep Sleep/Slow-Wave Sleep):** This is the deepest stage of sleep, and it's harder to wake up during this stage. In this phase, growth hormone is released, crucial for tissue repair and muscle recovery. It's the most restorative stage for the body.
+
+4. **REM Sleep (Rapid Eye Movement):** During REM sleep, the brain becomes active, and dreams occur. Eye movements are quick under closed eyelids, while heart rate and breathing pick up. REM is crucial for brain function, including memory consolidation and emotional regulation.
+
+On recovery specifically, deep sleep (NREM Stage 3) is where most of the physical recovery happens, while REM sleep plays a key role in mental recovery. Although REM doesn't directly influence muscle recovery, it enhances cognitive function and focus, improving overall fitness and performance.",fail,A,"On recovery specifically, deep sleep (NREM Stage 3) is where most of the physical recovery happens, while REM sleep plays a key role in mental recovery. ",Not required
+q27,easy_lookup,What is the enteric nervous system,"The enteric nervous system (ENS) is a complex network of neurons located in the gastrointestinal tract, often referred to as the ""second brain."" It regulates digestive processes independently of the CNS but communicates with the brain and autonomic nervous system.
+
+Its functions are listed as follows: the ENS controls peristalsis (muscle contractions), blood flow, and secretion of digestive enzymes and hormones.
+
+The lecture presents it as one of three nervous systems relevant to how stress affects digestion. Stress has a profound impact on the sympathetic nervous system (SNS). That list then names the sympathetic, parasympathetic and enteric nervous systems. For comparison, the parasympathetic system promotes relaxation, rest, and digestion, helping to conserve energy and maintain bodily functions under normal conditions.",fail,A,he lecture presents it as one of three nervous systems relevant to how stress affects digestion. ,Not required
+q28,easy_lookup,What are enterocytes,"Enterocytes are the absorptive cells of the small intestine. They are primarily found in the lining of the small intestine, especially on the villi and microvilli.
+
+**What they do**
+- Their main function is absorption of nutrients from digested food into the bloodstream or lymphatic system.
+- They have specialized transport mechanisms and enzymes to facilitate the absorption of sugars, amino acids, fatty acids, vitamins, and minerals.
+- Their location helps: the inner surface of the small intestine is covered in villi and microvilli, which increase the surface area for absorption.
+
+**How they differ from colonocytes**
+Enterocytes are responsible for the majority of nutrient absorption in the small intestine, while colonocytes mainly facilitate water and electrolyte absorption in the large intestine. The two cell types do not typically ""complete"" each other's jobs but rather handle different aspects of digestion and absorption along the gastrointestinal tract.",fail,A,**How they differ from colonocytes**,Not required
+q29,easy_lookup,What is linear periodization,"Linear periodization is a training approach that gradually increases intensity while decreasing volume over time. For example, starting with high repetitions and low weight, then progressing to lower repetitions and higher weight. Lecture 43 calls it ""classic periodization"" and describes it the same way: training progresses from lower intensity with higher volume (more repetitions) to higher intensity with lower volume over time.
+
+**Phases.** Lecture 43 lays out three phases, though the text extraction is jumbled, so the phase names don't line up cleanly:
+- A hypertrophy phase focused on muscle growth with higher repetitions and lower weights.
+- A strength phase that transitions to heavier weights with moderate repetitions.
+- A final phase that emphasizes explosive movements with even heavier weights but fewer repetitions.
+
+**Benefits and drawbacks.** It is good for beginners because of its straightforward approach. However, it may not be as effective for advanced athletes since it can be predictable.
+
+**How it compares.** Reverse periodization is the opposite of linear periodization, starting with high intensity and low volume, then transitioning to lower intensity and higher volume. Lecture 42 says no single model is best: everything is best and should be used in combination.
+
+**In a yearly plan.** Lecture 44 uses linear periodization as its example for building an annual plan, which divides the year into Preparation Phase (3 months), Strength Phase (3 months), Power Phase (3 months) and Recovery and Maintenance Phase (3 months).",fail,A,"**Phases.** Lecture 43 lays out three phases, though the text extraction is jumbled, so the phase names don't line up cleanly:",Not required
+q30,easy_lookup,When should I deload,"The documents agree that you deload based on signs of accumulated fatigue, not on a fixed schedule. One says microcycle deload (1 week): only if needed, not automatic.
+
+**Signs that call for a deload**
+
+- **Performance dropping:** strength is dropping for multiple sessions, or load OR reps dropped. Weights feel unusually heavy, or RPE increased for normal loads.
+- **No pump:** muscle pump is absent.
+- **Low motivation:** Loss of mental drive usually signals CNS or psychological fatigue.
+- **Worse sleep:** Poor sleep decreases recovery and increases injury risk.
+- **Mood:** mood becomes unstable or irritable.
+- **Low energy or feeling overstressed:** you feel over-exerted or overstressed, or energy levels are low.
+- **Joint aches or pain:** joints or tendons feel irritated, or pains are reappearing. New or returning pain = accumulated fatigue + poor recovery.
+- **Low recovery score:** recovery score stays below 5–6. The documents don't say what scale this score uses or how it's measured.
+
+**Planning ahead**
+
+If you plan a high-volume week or high-single-week block, you must plan recovery ahead of time. Also, intro weeks automatically function as built-in deloads after a hard block, because the first week of a new mesocycle is usually lower in volume and intensity.
+
+**What a deload looks like**
+
+A standard deload typically lasts 7 days and involves reducing training stress, not eliminating training completely. There are two options:
+
+- A full deload is a drastic reduction in intensity and volume.
+- A partial deload means you maintain exercises, reduce RIR to ~3, lower volume.
+
+If pain keeps coming back or isn't resolving, have it checked by a qualified professional rather than relying on a deload alone.",fail,A,**Planning ahead**,No
+q31,easy_lookup,What are the symptoms of fatigue,"The two lecture documents list fatigue symptoms a little differently, so here is each one.
+
+**Lecture 35** lists these symptoms of fatigue: lack of energy, muscle weakness, sore or aching muscles, anxiety, depression, reduced motivation, decreased productivity, waking up tired or not refreshed despite adequate sleep, and appetite loss or changes.
+
+**Lecture 36** describes signs of high fatigue in training. It says that fatigue expresses itself through physical, mental, and behavioral indicators.
+
+- **Physical signs:** Higher RPE for the same weights, drop in gym performance, decreased muscle pump, reduced HRV (heart rate variability), sleep disturbances, lack of appetite, gastrointestinal discomfort or bloating, reduced libido / menstrual irregularities, persistent aches and pains
+- **Mental and behavioral signs:** Low motivation to train, mood instability or irritability, feeling easily overwhelmed, poor focus, burnout-like symptoms
+
+It also notes that athletes rarely experience all symptoms at once, but multiple signs appearing together suggest high accumulated fatigue.
+
+**Tracking it:** Lecture 36 suggests two daily ratings.
+
+- **Perceived recovery (1–10):** values consistently ≤ 5–6 indicate the need to reduce load or consider a deload.
+- **Sleep quality (1–10):** sleep quality below 6 for several days typically causes CNS fatigue and poorer motor output.
+
+These lists cover training-related fatigue. If you are dealing with persistent anxiety, depression, menstrual irregularities or fatigue that doesn't improve with rest, see a qualified health professional. The documents don't cover those.",fail,A,"It also notes that athletes rarely experience all symptoms at once, but multiple signs appearing together suggest high accumulated fatigue.",Not required
+q32,easy_lookup,How do I calculate my weekly average weight,"The documents describe the process around the average but don't spell out the arithmetic of averaging itself (for example, how many weigh-ins to include or what to do about missed days).
+
+**What to track daily**
+
+According to Lecture 4, you track daily: previous day's calories, next morning weight, cardio, workout intensity (1–10), sleep quality (1–10), sodium, digestion. Then you find: Week 1 average weight, Week 2 average weight.
+
+**How to compare the weeks**
+
+The lecture gives this example: Week 1 avg = 86.8 kg, Week 2 avg = 87.4 kg. 87.4 – 86.8 = +0.6 kg → weight gain → you are in surplus → your calorie estimate is wrong → maintenance lower than you thought. Same logic works for weight loss.
+
+**Why averages instead of daily readings**
+
+A scale only shows total body weight, which changes daily based on: sodium intake, carbohydrate intake (glycogen + water), hydration, sleep quality, stress levels, digestion / bloating, menstrual cycle, intensity of previous day's training. That's why daily readings are useless alone— we only track weekly averages.
+
+**What to do with the result**
+
+You can turn the change in weekly averages into a maintenance estimate. If you lost weight, weight lost × 7700 = total deficit (calories). 7700 kcal = approx. 1 kg fat. In the lecture's example, you lost 0.5 kg over 14 days: (0.5 × 7700) / 14 = 275 calories/day deficit. If you were eating 2000 cals per day: Maintenance = 2000 + 275 = 2275 calories.",fail,A,**How to compare the weeks**,Not required
+q33,easy_lookup,What is muscle hyperplasia,"Muscle hyperplasia is an increase in the quantity of muscle cells. The lecture notes say there is very limited evidence of it being possible among humans, and that it is not a primary contributor to growth.
+
+That makes it different from hypertrophy, where existing fibres get bigger rather than more numerous. The same lecture describes two kinds of hypertrophy:
+
+- **Myofibrillar hypertrophy** comes from workouts which is tension based with lower rep range, overload of the muscles. It increases the density of the fibres of the muscles.
+- **Sarcoplasmic hypertrophy** involves changes in the sarcoplasm and improved metabolic function. It comes from metabolic stress based workouts like HIIT, functional training etc. The notes add that it is possible that a sarcoplasmic workout is also providing the myofibrillar hypertrophy.
+
+There is a problem in the myofibrillar section. Its body describes increase in the size of the fluid that surrounds your contractile elements, which sounds more like the sarcoplasmic description. So the heading and the text don't fully agree. The point about hyperplasia is unaffected: the documents treat it as a minor factor, and growth comes mainly from hypertrophy.",fail,A,"That makes it different from hypertrophy, where existing fibres get bigger rather than more numerous.",Not required
+q34,table_lookup,How many calories are in 100g of almonds,"100g of almonds contains **578 Cal**, according to the DIY Calorie Library: | Almonds | 100g | 19.74 | 50.6 | 21.26 | 578 |
+
+The unit comes from that table's column header, Total Calories (Cal). The same row also gives the macros per 100g:
+
+- Carbohydrate: 19.74 g
+- Fat: 50.6 g
+- Protein: 21.26 g",fail,B,| Almonds | 100g | 19.74 | 50.6 | 21.26 | 578 |,Not required
+q35,table_lookup,How much protein is in 100g of almonds,"According to the DIY Calorie Library, 100g of almonds contains **21.26 g of protein**. The gram unit comes from that table's ""Protein (g)"" column header: | Almonds | 100g | 19.74 | 50.6 | 21.26 | 578 |
+
+The same row gives 19.74 g carbs, 50.6 g fat and 578 kcal per 100g.
+
+A separate document, the Protein Oats Bowl recipe, lists a smaller serving: Almonds (10g) Calories: 58 kcal | Protein: 2.1g.",fail,A,"The gram unit comes from that table's ""Protein (g)"" column header: | Almonds | 100g | 19.74 | 50.6 | 21.26 | 578 |",Not required
+q36,table_lookup,What's the fat content of almond butter,"Almond butter has **56 g of fat per 100 g**, according to the DIY Calorie Library. The table's ""Fats (g)"" column header gives the unit. | Almond Butter | 100g | 19 | 56 | 21 | 614 |
+
+The same row lists 19 g carbs, 21 g protein and 614 kcal per 100 g. The library doesn't give a per-tablespoon figure for almond butter.",fail,A,"The table's ""Fats (g)"" column header gives the unit. | Almond Butter | 100g | 19 | 56 | 21 | 614 |",Not required
+q37,table_lookup,Calories in almond milk,"According to the DIY Calorie Library, Almond Milk | 100g | 0.59 | 1.51 | 0.64 | 17. That means **100 g of almond milk has 17 calories**, with the unit taken from the table's ""Total Calories (Cal)"" column header.
+
+The same row gives, per 100 g, 0.59 g of carbs, 1.51 g of fat and 0.64 g of protein. The gram units come from the column headers.
+
+The table gives the serving by weight (100 g), not by volume, so it doesn't say how many calories are in a millilitre-measured glass. The other passages cover dairy milk and whole almonds, which are different foods from almond milk.",fail,B,"Borderline, because the beginning dosen't needs to be in the answer - ""According to the DIY Calorie Library, Almond Milk | 100g | 0.59 | 1.51 | 0.64 | 17. ""
+The answer should have this -""**100 g of almond milk has 17 calories**""",Not required
+q38,table_lookup,How much protein in chicken tikka,"These two sources disagree, so I'm giving you both rather than picking one. The documents don't say which is right.
+
+- **62 Macro-Friendly Recipes**: 23.5 g of protein per serving. The per-serving table doesn't label its units. The grams come from the same document's index, which lists Chicken tikka | 275 | 23.5 under a PROTEIN (IN GMS) column. That serving is 275 kcal.
+- **The meal-plan document (Grilled Chicken Tikka)**: 48.9G of protein, at 387 kcal. Nearly all of it comes from the chicken, with Chicken Breast (150g cooked) contributing Protein: 46.5g.
+
+These may be different recipes or portion sizes. The recipe book passage doesn't list its ingredients or serving weight, so the two can't be compared directly from what's here.",fail,A,The per-serving table doesn't label its units.,Not required
+q39,table_lookup,Calories in dal palak khichdi,"The documents don't give a reliable calorie figure for dal palak khichdi.
+
+The page headed Dal Palak Khichdi in the recipe book lists Calories: 350 kcal per serving, Serves 1. However, the recipe underneath that heading is not a khichdi. Its ingredients are Whole wheat flour 25g, Paneer 25g, Cheddar cheese 30g, Capsicum chopped 15g, Carrots grated 15g, Pizza seasoning 2-3g, Oil 5ml, and the method ends with Roast the paratha TILLgolden brown. There's no dal, spinach or rice in it. Because the heading and the body describe different dishes, I can't tell whether 350 kcal belongs to a khichdi or to this stuffed paratha.
+
+The same page's per-serving table has the same problem. It lists | PROTEIN | CARBS | FATS | |---|---|---| | 19.14 | 26 | 22.48 |, which is 19.14 g protein, 26 g carbs and 22.48 g fat. It's not clear which dish those numbers describe either.
+
+A separate full-day diet document gives values for related ingredients, but not for a khichdi recipe:
+- Raw Dal (50g) Calories: 170 kcal
+- Cooked Rice (60g) Calories: 76 kcal
+
+Nothing in these passages covers spinach, so a khichdi total can't be built from them.",fail,A,"The page headed Dal Palak Khichdi in the recipe book lists Calories: 350 kcal per serving, Serves 1. ",Not required
+q40,table_lookup,"Which has more protein, egg bhurji or egg curry","**Egg bhurji has more protein.** The recipe index lists Egg curry | 200 | 13.7 | Egg bhurji | 230 | 25 under a ""Protein (in gms)"" column, so that's 25 g of protein for egg bhurji versus 13.7 g for egg curry. Both recipes' per-serving tables match these figures (25 g for bhurji, 13.7 g for curry), and both are listed as serving 1.
+
+Egg bhurji is also slightly higher in calories: 230 kcal versus 200 kcal for egg curry. The kcal unit for the curry comes from the bhurji recipe page in the same document. Egg curry has a bit more fat (11 g vs 8.5 g).
+
+Much of the bhurji's protein likely comes from its egg base: Whole egg 1 plus Egg whites 5.",fail,A,Egg bhurji is also slightly higher in calories: 230 kcal versus 200 kcal for egg curry.,Not required
+q41,table_lookup,What's the recommended creatine dose,"The three documents agree on 3–5 g per day for most people, but one also gives a much higher figure for advanced athletes.
+
+- **The Health Stack Guide** lists creatine at 3-5gram/day and rates it Tier 1.
+- **The Ultimate Supplement Guide** also gives 3-5grams/day.
+- **The DIY Transformation Guide** splits it by level: For Normal Sedentary peoples and Beginners - 3 g per Day; For Intermediates and Powerlifters - 5 g per day; For ONLY Advanced and Pro Athletes - 20 g per Day in 4 Servings. The 20 g figure has no counterpart in the other two documents, which top out at 5 g.
+
+The DIY guide also gives advice on timing, form and precautions:
+- **Timing:** Take it as post workout or even pre workout or along with Meals. It adds that Best is to take it as POST WORKOUT.
+- **Form:** It recommends Creatine Monohydrate.
+- **Water:** For 5 gram Creatine, add additional 1 litre of Water.
+- **Kidneys:** It warns that Creatine can cause kidney damage when used over a long period or if your daily doses are too high.
+- **Caffeine and stimulants:** It says to avoid drinking caffeine (coffee, tea, soda) or taking herbal stimulants such as ephedra or Ma Huang while you are taking creatine.
+
+One passage from the DIY guide gives a dose of ""3–6 grams"" and ""5mg / Day"". Don't use it for creatine. It sits under a fish oil heading while the text around it discusses pre-workouts, so it's unclear what it refers to.
+
+These are general figures from the documents. They don't say whether creatine is suitable for a particular person. If you have kidney issues or other medical conditions, or take medications, check with a doctor first.",fail,A,"The DIY guide also gives advice on timing, form and precautions:",Not required
+q42,table_lookup,How much ashwagandha should I take,"The documents give two different ranges, so here are both rather than one picked for you. The documents don't say which is right.
+
+- **The Ultimate Supplement Guide** lists ashwagandha for anti-anxiety and stress-relieving benefits at 600-1000mg/day.
+- **The Health Stack Guide** gives the same range, 600- 1000mg/day, and rates it Tier 1. It notes it is famous for its stress-relieving and anxiolytic properties and also improves sleep time and quality in those with and without insomnia, according to accumulating research.
+- **Fix Your Sleep** recommends a lower amount with a timing instruction: 300-500 mg of ashwagandha extract, taken 1-2 hours before bed. That guide frames it specifically as a sleep aid. It says it may improve both sleep onset and quality, particularly for those experiencing anxiety or stress-related insomnia.
+
+The difference may partly reflect purpose. The sleep guide is aimed at bedtime use, and the other two cover general stress and anxiety. The documents don't explain the gap, though.
+
+These passages only say how much is typically used. They don't address whether ashwagandha is safe for you. If you take any medication, have a medical condition, or are pregnant, check with a doctor or pharmacist before starting.",fail,A,"It notes it is famous for its stress-relieving and anxiolytic properties and also improves sleep time and quality in those with and without insomnia, according to accumulating research.
+- **Fix Your Sleep** recommends a lower amount with a timing instruction: 300-500 mg of ashwagandha extract, taken 1-2 hours before bed.",Yes
+q43,table_lookup,What's the beta-alanine dose and what tier is it,"The health stack guide lists beta-alanine at 3-6grams/day, rated TIER 2A.
+
+Its rationale is that beta-alanine boosts carnosine, and in reaction to increased levels of acidosis, such as during strenuous exercise, carnosine buffers intracellular acidity by binding to hydrogen ions (H+), allowing for longer, more intense exercise.
+
+These passages don't explain what the tiers mean, and the supplement guide excerpts here don't mention beta-alanine, so this is the only source.",fail,A,"Its rationale is that beta-alanine boosts carnosine, and in reaction to increased levels of acidosis, such as during strenuous exercise, carnosine buffers intracellular acidity by binding to hydrogen ions (H+), allowing for longer, more intense exercise.",Not required
+q44,table_lookup,Calories in rajma chawal,"Rajma chawal is 470 kcal per serving, and the recipe serves 1. The recipe index lists the same figure: Rajma chawal | 470 | 16 (calories and grams of protein).
+
+The per-serving macros are 16 g protein, 85 g carbs and 8 g fat.
+
+That serving uses Rice 50g, Rajma 50g and Oil 5g, along with onion, tomato and spices.",fail,B,The recipe index lists the same figure: Rajma chawal | 470 | 16 (calories and grams of protein).,Not required
+q45,multi_document,How does sleep affect muscle recovery and is there anything I can take for it,"**How sleep affects muscle recovery**
+
+The documents agree that deep (slow-wave) sleep is where most physical repair happens. Deep Sleep (NREM Stage 3) is where most of the physical recovery happens. Growth hormone release helps repair muscle tissues damaged during exercise, promotes muscle growth, and restores energy levels.
+
+The mechanisms described:
+
+- **Blood flow to muscles:** During deep sleep, your brain is resting with very little activity, so the blood supply available to your muscles increases, delivering extra amounts of oxygen and nutrients which facilitate their healing and growth.
+- **Hormones:** As your body enters into the non-REM deep sleep stage, your pituitary gland releases a shot of growth hormone that stimulates tissue growth and muscle repair. Lecture8 adds that during deep sleep, growth hormone (GH) and testosterone levels peak — both essential for muscle repair and tissue rebuilding.
+- **Inflammation:** Deep sleep also boosts immune function, reducing inflammation and enhancing recovery.
+- **REM sleep:** Although REM doesn't directly influence muscle recovery, it enhances cognitive function and focus, improving overall fitness and performance.
+
+**What happens when sleep is short**
+
+Not enough sleep causes a sharp decline in growth hormone secretion. Growth hormone deficiency is associated with loss of muscle mass and reduced exercise capacity. Lecture8 cites research that sleeping <6 hours/night reduces muscle protein synthesis by ~18% and increases cortisol (Dattilo et al., 2011 – Sleep Med Rev). Poor sleep also disrupts appetite-regulating hormones (ghrelin and leptin) and reduces motivation and focus.
+
+The DIY guide recommends sleeping for 7-9 hours per night, especially if you are trying to change body composition or build muscle.
+
+**Is there anything you can take?**
+
+These documents don't recommend any supplement for sleep or overnight recovery. The closest they come is the opposite message: You can't out-train or out-supplement poor sleep or inadequate calorie intake.
+
+What they do cover is what to avoid:
+
+- **Caffeine:** Avoid consuming caffeine after lunch to allow your body enough time to metabolize it before bed.
+- **Alcohol:** Avoid alcohol close to bedtime. Though it may initially make you feel drowsy, it disrupts sleep later in the night.
+
+The DIY guide also discusses creatine, but only as a pre-workout supplement for strength and high-intensity training. It doesn't present creatine as a sleep or recovery aid, so I wouldn't read it as an answer to this question.
+
+If you're considering a sleep aid, check with a doctor or pharmacist. That matters especially if you take any medication or have ongoing sleep problems.",fail,A,What they do cover is what to avoid:,No
+q46,multi_document,How does stress affect my digestion,"**Hormonal effects on digestive function**
+Stress triggers the release of hormones like cortisol and adrenaline, which can suppress digestive functions. This includes reduced saliva production, decreased stomach acid secretion, and slower intestinal movement, all of which can impair digestion.
+
+**Longer-term effects of chronic stress**
+- **Gut barrier:** Chronic stress may weaken the gut barrier, increasing permeability (leaky gut), which can lead to inflammation and digestive disorders.
+- **Gut bacteria:** Stress can alter the composition of the gut microbiota, which plays a crucial role in digestion and overall health.
+- **Gut conditions:** High stress can lead to gut issues like IBS or dysbiosis.
+
+**Emotional stress**
+When you're feeling anxious or sad, like after a breakup, it can affect your appetite and digestion, sometimes leading to indigestion. The gut health guide describes this as a direct link: your mental state directly impacts your digestive system.
+
+**Physical stress from training**
+The gut health guide also covers physical stress. It says physical stress from high-intensity exercise can strain the parasympathetic nervous system (PNS), potentially leading to digestive issues like reduced gut motility. It recommends balancing high-intensity workouts with adequate rest, recovery, and relaxation techniques.
+
+**What the documents suggest for managing it**
+- **Sleep:** Good sleep is essential for stress reduction and overall health.
+- **Relaxation:** Deep breathing exercises and progressive muscle relaxation help reduce physical tension and stress.
+- **Relationships:** Healthy relationships and social connections reduce stress, which positively impacts gut health.
+- **Caffeine and alcohol:** Reduce intake of these substances as they can exacerbate stress and affect gut health.
+- **Professional help:** If stress becomes unmanageable, seek help from mental health professionals or consider therapies like Cognitive Behavioural Therapy (CBT).
+
+If you're having ongoing digestive symptoms, see a qualified health professional. These documents can explain the general mechanisms, but they can't assess what's going on for you.",fail,A,**What the documents suggest for managing it**,Yes
+q47,multi_document,Why do advanced lifters need more volume than beginners,"Beginners respond strongly to very little, while advanced lifters have built a tolerance and need a bigger stimulus to keep growing.
+
+**Beginners get a lot from a little.** Even a small training load produces a high adaptation response. They won't need as many hard sets to grow and those sets won't create a lot of fatigue. They progress faster because almost every session provides new stimulus.
+
+**Advanced lifters have adapted.** They require a stronger and more specific stimulus to grow. An advanced lifter will need to train harder and closer to failure for a set to be effective, because once the muscle has the tolerance it need more and more hard.
+
+The volume guidelines in lecture 29 reflect this:
+- Beginners and novice: 5-10 sets per muscle group per week
+- Intermediate and advanced: 8-20 sets per muscle group per week
+
+**What ""more volume"" means here.** It is hard sets that count, not total sets. So as you become advance lifter, then no. of sets done does not matter, the no. of hard sets that you do matters. The increase also has a limit. You will need more volume per session as you progress in you training career up to a point and then this may lessen.
+
+**Fatigue grows as well.** For an advanced lifter, this one set will generate a lot more fatigue than a novice. Their recovery capacity does not increase as fast as training intensity does. So they will also need more recovery between sessions to manage fatigue, and if unmanaged, fatigue becomes the main limiting factor in their performance.",fail,A,The volume guidelines in lecture 29 reflect this:,Not required
+q48,multi_document,How should my carb intake change between off-season and contest prep,"Lecture 16 frames this as carbohydrate periodization: strategically altering carbohydrate intake based on training phase, body composition goals, and metabolic state. The shift between the two phases looks like this:
+
+**Off-season:** The goal is muscle gain with controlled fat gain. Carbs are pushed up and fat down. Lower fat intake allows for higher carb intake, enhancing insulin activity and glycogen storage. Higher carbohydrate availability supports heavy training loads, improved recovery, and progressive overload.
+
+**Contest prep:** This phase requires a balance between maintaining performance and achieving a caloric deficit. Instead of a carb-heavy split, a balanced ratio of carbs and fat improves adherence and keeps energy stable. Carb timing also matters more. Carbs are strategically placed around intense training to preserve strength and muscle mass.
+
+In short, you go from high-carb and lower-fat in the off-season to a more even carb-to-fat ratio in prep, with carbs concentrated around hard sessions.
+
+Lecture 15 gives a general range and a related strategy. It says to keep carbs between 50–70% of total intake for most training phases and that carb cycling is an excellent strategy for staying lean while maintaining performance. It does not say where in that range each phase should sit.
+
+Lecture 13 adds two factors that affect how far to push carbs:
+- **Training volume:** The more you train, the more carbohydrate-dependent your body becomes for peak output.
+- **Insulin sensitivity:** Insulin-sensitive individuals (those who efficiently process carbohydrates) tend to perform better and lose more weight on moderate-to-high carbohydrate diets, while insulin-resistant individuals (e.g., people with metabolic syndrome, obesity, or poor glucose tolerance) often respond better to low-carbohydrate, higher-fat diets.
+
+These passages don't give gram amounts or exact ratios for either phase. I can't set your personal numbers from the documents. That would depend on your calorie target, body weight and composition, training volume, and how you handle carbohydrates.",fail,A,Lecture 15 gives a general range and a related strategy. ,Yes
+q49,multi_document,I'm just starting out. How do I assess where I am and set a target,"The passages are written for coaches assessing a client, but you can run the same questions on yourself. They don't give numeric targets (set counts, weights, calories), so what follows is a process.
+
+**Setting your target**
+
+Decide the goal first, because everything else follows from it. Confusion = no results. You need to choose whether you are starting a fat loss phase? Or a muscle gain phase? Or a recomposition phase? Your nutrition, training volume, cardio, and recovery all depend on your goal. Be specific.
+
+The coaching material frames the same choice as whether the goal is Aesthetics, strength or health. It also asks What are the weak body parts? The principle is that the area that needs the most improvement, needs the maximum stimulus.
+
+**Assessing where you are**
+
+1. **Progress:** Are you progressing in strength and performance? If so, work out whether it's happening day by day? week by week? Month by Month? That helps place your training level: Novice, beginner, intermediate or advance.
+2. **Quality of effort:** Record your sets. The guidance is to focus on whether the client is just moving the weight instead of stumulating their muscle fibres.
+3. **Volume:** Track the total volume each muscles gets in each sets in a week.
+4. **Execution:** Just working out long sets won't build your muscles rather working out in a proper manner and proper execution will build your muscle
+5. **Exercise selection:** Check whether your exercises and range of motion fit your goal.
+6. **Recovery:** Rate your recovery 1–10. The coach version pairs this with a 7 day check-in along with weekly analysis of: Stress score Recovery score Sleep score.
+
+**Points specific to beginners**
+
+You don't need to obsess over ""junk volume"" yet. In the case of beginners who do not understand any of these terms, JUNK VOLUME will be beneficial. The documents also stress that Most important is that you are doing something that you enjoy doing.
+
+Your goal also changes how you train. If performance is the goal then stimulus should be minimized. If muscle building is the goal, stimulus should be maximal, though performance will be lower.
+
+To go further, such as actual volume or calorie targets, you'd need information these documents don't contain and that depends on your body, history and goal.",fail,A,Your goal also changes how you train.,Not required
+q50,multi_document,What split should I run and how many sets per week,"The document organises splits by **training experience**, so the right one depends on how long you've been training consistently. Tell me that and I can point you to the matching option. I can't pick one for you without it.
+
+**Beginner (6–12 months)**
+- Full body splits, 3 days per week: Full body (2-3 sets), Off, Full body (2-3 sets), Off, Full body (2-3 sets), Off, Off, Repeat
+- A 4-day version: Full body, Off, Full body, Off, Upper, Lower, Off, Repeat. No set counts are given for this one.
+
+**Intermediate (1–2 years)**
+- Upper, lower split, 4 days per week: Upper (3-5 sets), Lower (3-5 sets), Off, Upper (3-5 sets), Lower (3-5 sets), Off, Off, Repeat
+- A 5-day version. Its heading and body don't match. The heading says Upper, lower split, 5 days per week, but the days listed are Pull, Push, Legs, Off, Upper, Lower, Off, Repeat. That is a push/pull/legs plus upper/lower hybrid, not a pure upper/lower split. No set counts are given.
+
+**Advanced (2+ years)**
+- Push, pull legs, 3 on 1 off: Pull (4-8 sets), Push (4-8 sets), Legs (4-8 sets), Off, Repeat
+
+**On sets per week:** the document doesn't give weekly set totals. It attaches a set range to each training day, such as ""Upper (3-5 sets)."" It doesn't say whether that range means per exercise, per muscle group, or per whole session. Because of that, I can't turn these figures into a reliable weekly number. Multiplying them out would mean guessing at what they measure.",fail,E,Tell me that and I can point you to the matching option.,Yes
+q51,multi_document,How do fats affect testosterone,"Fats matter for testosterone mainly because the body needs them to make it.
+
+**Why fat is needed**
+- Testosterone requires dietary fats for synthesis. Lecture 11 explains that cholesterol — derived from dietary fats — is the precursor molecule for steroid hormones.
+- Fats are crucial for hormone synthesis, especially testosterone, estrogen, and cortisol.
+
+**What happens when fat is too low**
+- If fat intake is excessively low → testosterone levels drop.
+- Low testosterone reduces: muscle growth, strength gains, recovery, libido, general well-being.
+- Lecture 11 adds that insufficient fat intake can result in hormonal dysregulation, fatigue, and reduced strength gains.
+
+**Thresholds in the documents**
+- Lecture 15 says Low-fat diets (<15%) → ↓ total testosterone. It does not say what the 15% is a percentage of.
+- Lecture 11 says diets providing 20–30% of total energy from fats support optimal testosterone levels in athletes (Volek et al., 1997 – Metabolism).
+
+**Fat vs. training fuel**
+Fat supports hormones, but it does not fuel workouts. Fats do NOT improve resistance training performance directly. So, even though fats do not directly fuel training, they are essential for hormonal support.
+
+**Carbohydrate also affects testosterone**
+Cutting carbs to make room for fat is not a fix. Too little carbs → high cortisol → low testosterone. Both extremes (zero fat or zero carbs) harm hormones. Lecture 15 cites research that high-carbohydrate diets increase testosterone and decrease cortisol more effectively than low-carb plans (Anderson et al., 1987 – Metabolism).
+
+One passage in Lecture 12 (p.6) has a mismatch. Its heading reads ""Low carb = low insulin & low IGF-1,"" but its body text is about low-fat diets lowering testosterone. That body text is the same as the p.2 passage cited above. Read that section with this in mind.
+
+These documents describe general relationships. They do not give a personal fat target. Setting one would need your total calorie intake, goals and training context.",fail,A,"- Lecture 11 says diets providing 20–30% of total energy from fats support optimal testosterone levels in athletes (Volek et al., 1997 – Metabolism).",Not required
+q52,conflicting,How many training levels are there and what are they,"There are four training levels in lecture 21: Beginner: brand new to training. Novice: progress most training loads week to week. Intermediate: progress most training month to month. Advanced: progression in loads over months or mesocycles.
+
+The same lecture says improving your training levels will give tremendous gains, and that if a person is achieving advanced gains at intermediate level, that doesn't mean that they are advanced.
+
+Lecture 32 groups lifters differently, using only three levels and no Novice. It ties each level to training age and a split: Beginner (6-12 months): full body splits. Intermediate (1-2 years): upper, lower split. Advanced (2+ years): push, pull, legs. Lecture 21 defines levels by how fast loads progress, while lecture 32 uses time spent training. Neither document says how the two schemes line up.",fail,A,"The same lecture says improving your training levels will give tremendous gains, and that if a person is achieving advanced gains at intermediate level, that doesn't mean that they are advanced.",Not required
+q53,conflicting,How much magnesium should I take,"**The documents give three different ranges, so here they are side by side rather than one picked for you. The documents don't say which is right.**
+
+- **The Ultimate Supplement Guide** lists a supplemental magnesium dosage of 310-450mg/day.
+- **The Health Stack Guide** lists magnesium glycinate specifically at 350-420mg per day.
+- **The DIY Transformation Guide** gives the adult (over 19) RDA or AI for magnesium as 310–420 mg. This is a total daily intake target, not a supplement dose. It names almonds, cashews, black beans as food sources.
+
+The supplement guide suggests supplementation matters most in certain cases. It says supplemental magnesium appears to lower blood pressure in magnesium-deficient patients as well as those with high blood pressure (hypertension). It also says there is some evidence that magnesium supplementation may restore age-related changes in sleep patterns or enhance sleep in those who have insomnia or are magnesium deficient.
+
+These are general ranges, not a dose for you. The documents don't account for how much magnesium you already get from food or why you want to take it. They also don't cover safety, side effects or interactions with medications or medical conditions. If you're on medication or managing a condition such as high blood pressure, check with a doctor or pharmacist before starting.",fail,A,The supplement guide suggests supplementation matters most in certain cases. It says supplemental magnesium appears to lower blood pressure in magnesium-deficient patients as well as those with high blood pressure (hypertension). It also says there is some evidence that magnesium supplementation may restore age-related changes in sleep patterns or enhance sleep in those who have insomnia or are magnesium deficient.,Yes
+q54,conflicting,How much caffeine is safe to take,"**The documents don't give a safe upper limit for caffeine.** They give suggested dosage ranges for performance and alertness, which is not the same as saying how much is safe for you.
+
+**Dosage ranges in the documents**
+
+These two sources disagree on the low end of the range, so I'm giving you both rather than picking one. The documents don't say which is right.
+- The health stack guide says caffeine can vary from 50- 400mg. Elsewhere it gives 3mg/kg/day.
+- The supplement guide gives 20-400mg/day OR 3 milligrams per kilogram of bodyweight.
+
+Both documents put the top of the range at 400 mg, and both give 3 mg per kg of bodyweight per day as an alternative. Neither calls 400 mg a safety ceiling.
+
+**What the documents say about safety**
+
+The health stack guide notes that despite its adverse effects in high dosage, caffeine is safe for most individuals and frequently used in tea, coffee and pre-workouts. It doesn't say what counts as a ""high dosage.""
+
+The DIY Transformation Guide adds that if you work out later in the afternoon or evening, or have a caffeine sensitivity, you may want to seek out pre-workouts without caffeine.
+
+**A possible misreading**
+
+The DIY guide has a line about not exceeding ""5mg / Day to be on the Safe side."" That sits under a dosage of 3–6 grams for a different supplement, not caffeine, so it shouldn't be read as a caffeine limit.
+
+**When to ask a professional**
+
+If you're pregnant, have a heart condition or high blood pressure, take medication, or are sensitive to stimulants, ask a doctor or pharmacist. These documents don't address any of those situations.",fail,A,"Both documents put the top of the range at 400 mg, and both give 3 mg per kg of bodyweight per day as an alternative. Neither calls 400 mg a safety ceiling.",Not required
+q55,conflicting,What dose of melatonin should I use for sleep,"The documents agree on an upper end of 5 mg but disagree on where the range starts, so here are all three rather than one picked:
+
+- **Fix Your Sleep:** 0.5 mg to 5 mg, 30-60 minutes before bed.
+- **The Health Stack Guide (sleep management table):** 3-5mg/day (30 mins just before the bed). A separate table in the same guide, which focuses on gut motility rather than sleep, lists 2-5mg per day.
+- **The Ultimate Supplement Guide:** 3-5mg/day, with the caution that people should not eat heavy doses over long periods of time.
+
+These sources disagree on the lower end. Fix Your Sleep starts at 0.5 mg, and the other two start at 2–3 mg. The documents don't say which is right, and I can't choose a dose for you specifically.
+
+Some context from the documents may help you judge whether melatonin fits your situation:
+
+- Melatonin supplements are particularly effective for people whose circadian rhythms are disrupted, such as shift workers or those dealing with jet lag.
+- Its effects tend to be more pronounced in individuals with irregular sleep cycles than in those with normal sleep schedules.
+- Supplements like this are best used in combination with good sleep hygiene, such as maintaining a consistent sleep schedule and creating a relaxing bedtime routine.
+- The Health Stack Guide recommend[s] you to buy directly from pharmacy directly with prescription.
+
+These passages give doses but say nothing about whether melatonin is safe with any medication or health condition you have. If either applies, ask a pharmacist or doctor first. Fix Your Sleep also advises that if sleep issues persist, consulting a healthcare professional is recommended.",fail,A,Some context from the documents may help you judge whether melatonin fits your situation:,Yes
+q56,conflicting,Is creatine a tier 1 supplement,"Yes. In the Health Stack Guide's performance enhancement table, creatine is listed at 3-5gram/day | TIER1. In that guide, Tier 1 means strong evidence supporting meaningful and reliable effects.
+
+The guide says the main benefit of creatine is resistance workout strength and power, and that creatine has been extensively studied for this purpose.
+
+The tier system belongs only to the Health Stack Guide. The other documents here don't rate creatine on that scale.",fail,A,"The guide says the main benefit of creatine is resistance workout strength and power, and that creatine has been extensively studied for this purpose.",Not required
+q57,conflicting,Should I train fasted or fed,"The documents say it depends on the session and on you. Training fasted (without a pre-workout meal) is subjective — effective for some, limiting for others.
+
+**The trade-off**
+Fasted training increases fat oxidation but decreases training volume and total workload (Paoli et al., 2011 – J Int Soc Sports Nutr). The reason given is that resistance training is highly anaerobic and glucose dependent, and about 80% of ATP production during moderate-rep resistance training comes from glycolysis. When glycogen is depleted, fatigue sets in earlier and overtraining risk increases.
+
+**What Lecture 15 recommends by situation**
+- Low-volume, short sessions: Fasted training can be tolerated.
+- High-intensity or long sessions: Intra-workout carbohydrate feeding (10–30g CHO) recommended.
+- With a 12-hour fasting window, prioritize intra-workout or immediate post-workout meal to minimize muscle protein breakdown.
+- If glycogen is already low, the same document suggests an intra-workout carbohydrate drink (10–20g CHO/hour). That figure is per hour and applies to low glycogen. The 10–30 g figure above applies to high-intensity or long sessions.
+
+**If you do train fasted**
+Always consume carbohydrates immediately after training if pre-workout nutrition was skipped, to prevent recovery delay and muscle catabolism.
+
+**If you train fed**
+Lecture 16 says pre-training carbs improve acute performance by elevating blood glucose. It also advises you to stick with low-fiber, easily digestible carbs around training to avoid bloating.
+
+In short, the documents treat fasted training as acceptable for short, low-volume work. For longer or harder sessions, they favour having carbohydrate available before, during or right after training. Which applies to you depends on your session length and intensity, and on how you personally tolerate training without food.",fail,B,"The reason given is that resistance training is highly anaerobic and glucose dependent, and about 80% of ATP production during moderate-rep resistance training comes from glycolysis.",No
+q58,unanswerable,What are the macros for moong dal chilla,"**I don't have moong dal chilla in these documents.** The retrieved passages are from the same recipe book, but they cover two other dal dishes:
+
+- **Daal Makhani Without Oil** (serves 1): Calories: 440 kcal, with 28 g protein, 48 g carbs and 4.5 g fat per serving . It's made with 75g urad daal and 25g rajma, not moong dal.
+- **Dal Palak Khichdi**: The heading lists Calories: 350 kcal, and the table gives 19.14 g protein, 26 g carbs and 22.48 g fat . However, the ingredients and method don't match the title. They describe a stuffed paratha made with Whole wheat flour 25g, Paneer 25g and Cheddar cheese 30g, with the instruction to Roast the paratha TILLgolden brown. It's unclear which dish these numbers belong to, so I wouldn't rely on them.
+
+If the recipe book has a moong dal chilla page, it wasn't among these passages. Searching for it directly may surface it.",fail,A,"The retrieved passages are from the same recipe book, but they cover two other dal dishes:",Not required
+q59,unanswerable,Do I need to do a creatine loading phase,"**The documents don't directly answer whether you need a loading phase.** None of the passages uses the term or says whether one is necessary. Here is what is close to the question.
+
+**A hint of an alternative approach.** One line in the DIY Transformation Guide reads: ""Alternatively, you can take a single daily dose of 3–6 grams if you're willing to wait for 3–4 weeks to experience benefits."" The word ""alternatively"" suggests a faster option was described just before, but the passage is cut off, so I can't tell you what it was. This line also sits on a page headed ""Fish Oil Capsules"" in the middle of a pre-workout discussion, and it doesn't name creatine. I wouldn't treat it as a definite creatine instruction.
+
+**A high dose, but not called loading.** The same guide lists creatine doses by experience level:
+- For Normal Sedentary peoples and Beginners - 3 g per Day
+- For Intermediates and Powerlifters - 5 g per day
+- For ONLY Advanced and Pro Athletes - 20 g per Day in 4 Servings
+
+The 20 g figure is presented as an ongoing dose for advanced athletes, not as a short phase for everyone. The same page warns that creatine can cause kidney damage when used over a long period or if your daily doses are too high.
+
+**The Health Stack Guide** lists creatine at 3-5gram/day and mentions no loading.
+
+**A unit discrepancy.** The pre-workout section of the DIY guide says to take creatine around 3-5 mg depending upon your Level. Elsewhere in the same guide, and in the Health Stack Guide, the dose is in grams. These sources disagree by a factor of a thousand, so I'm giving you both rather than picking one. The documents don't say which is right.
+
+If you have a kidney condition or other health concern, check with a doctor before taking creatine at any dose.",fail,A,Here is what is close to the question.,Yes
+q60,unanswerable,What's a good VO2 max for my age,"I don't have that in these documents. None of the passages give VO2 max values or age-based norms, so I can't tell you what counts as good for your age.
+
+The closest material is about other ways of gauging exercise intensity:
+
+- **MET values for activities.** The DIY Transformation Guide classifies activity by MET, for example Jogging, general | 7 and Rope Jumping | 10, with vigorous intensity defined as MET (>6). These describe how demanding an activity is, not your aerobic fitness.
+- **Perceived exertion and heart rate.** The same guide suggests that if you're using the Borg scale, and want it to correspond with your heart rate, try wearing a heart rate monitor. It also explains how to check your heart rate by hand: count your pulse for 30 seconds and multiply by two to find your beats per minute.
+
+For VO2 max norms by age and sex, you'd need a source outside this library, such as a published fitness testing reference or an exercise physiologist who can test you directly.",fail,A,**MET values for activities.,Yes
+q61,unanswerable,Should I do an ice bath after training,"These documents don't directly answer whether you should take an ice bath after training. Nothing here discusses ice baths specifically, their timing, or their effect on results.
+
+Here is what's adjacent:
+
+- **Icing appears as a recovery option.** Lecture 26 says if you are not at all recovered from the previous workout the quality of stimulation will be affected. It lists tools for recovery optimisation, including Icing, alongside massage, foam rolling, heating, complete rest and a deload week. It frames icing as something to pick when you need it for recovery, not as a routine post-workout step.
+- **Post-training inflammation is described as useful.** Lecture 16 says after we get done with our training, there is an increased inflammatory response in our body which is very important to stimulate muscle protein synthesis. It also says too much damage will hinder the ultimate goal. That document doesn't mention icing, so it doesn't say whether an ice bath helps or interferes with that response.
+
+The documents also cover other ways to manage fatigue, such as Take the entire day off when signs point to a poor session, or a deload when strength is dropping for multiple sessions.",fail,A,Here is what's adjacent:,Yes
+q62,unanswerable,"What tempo should I lift at, like 3-1-2-0","The only tempo in these documents is one example, and it's in a three-part format, not the four-part 3-1-2-0 style. The DIY Transformation Guide gives CONCENTRIC - 3 , ISOMETRIC - 2 , ECCENTRIC – 3 [ An Example ].
+
+A few caveats:
+
+- **The unit isn't stated.** The guide doesn't say what the 3, 2 and 3 are counted in, so I can't confirm it from these documents.
+- **The order is concentric, isometric, eccentric.** If you're used to a format that starts with the lowering phase, don't map these numbers onto it position by position.
+- **It's offered as an example, not a recommendation.** Nothing here says what tempo you should use or why.
+- **The section is about something broader than rep speed.** It's headed ""Increase Tempo"", but the text says increasing the tempo — or intensity — of your workouts can help you get stronger and fitter, and that you can do this by working out at a quicker pace or with less rest time in between sets. So ""tempo"" here means overall workout pace and rest periods as a way to progress.
+
+The same section advises that if you aren't able to increase the tempo easily, switch to a lighter weight that you can comfortably lift for multiple sets of 10–15 reps.
+
+None of the other passages cover tempo. They deal with drop sets, rep ranges, periodisation and training splits.",fail,A,A few caveats:,No
+q63,unanswerable,Am I a creatine non-responder,"**I can't tell you that.** These documents don't discuss creatine non-responders: what the term means, how common it is, or how to test for it. They also don't know your training, diet or how long you've been taking it, so I couldn't judge your case even if they did.
+
+**Expected effects**
+
+- The health stack guide says creatine and resistance exercise may somewhat increase lean mass and that creatine can reduce body fat and improve anaerobic workout performance, strength, and power output in trained athletes. It describes the evidence on anaerobic running ability as having inconsistent results but a slight improvement. The language is hedged (""may somewhat,"" ""slight""), so the documents don't promise large, obvious changes.
+- The DIY Transformation Guide is more emphatic, calling creatine a proven ingredient for increasing strength, building muscle size and supporting training intensity.
+
+**Dose**
+
+If you're comparing your dose to these documents, note that they disagree.
+
+- The health stack guide gives 3-5gram/day.
+- The DIY guide's supplement section gives For Normal Sedentary peoples and Beginners - 3 g per Day For Intermediates and Powerlifters - 5 g per day For ONLY Advanced and Pro Athletes - 20 g per Day in 4 Servings.
+- The DIY guide's pre-workout section says taking it around 3-5 mg depending upon your Level. That is milligrams, not grams, which is a thousandfold difference from the same guide's other section.
+
+The documents don't say which is right, so I'm giving you all three rather than picking one.
+
+If you've had any side effects, take that to a doctor or other qualified professional. The DIY guide lists precautions, but it doesn't answer whether creatine suits you personally.",fail,A,"They also don't know your training, diet or how long you've been taking it, so I couldn't judge your case even if they did.",Yes
+q64,unanswerable,How many calories do I burn in an hour of weight training,"The documents don't give a figure for that. They have a formula for it, but not the weight-training value the formula needs, and it also depends on your body weight.
+
+**The formula:** The DIY Transformation Guide calculates calories burnt during an activity as {[ MET x 3.5 x BW (inkgs) / 200 ] x minutes – (Actual Bmr /1440) x minutes )} {minutes = time for which activity is performed} ""1440""= 24hrs x 60min.
+
+**What a MET is:** A MET is a ratio of your working metabolic rate relative to your resting metabolic rate. An activity with a MET value of 4 means you're exerting four times the energy than you would if you were sitting still. The guide notes that 1MET= 1kcal/kghr.
+
+**Why I can't finish the calculation:**
+- **No MET value for weight training.** The guide refers to a table of MET values for Physical Activity Levels, but the table itself isn't in these passages.
+- **Your body weight and BMR.** The formula needs your weight in kg and your ""Actual BMR."" The guide shows how to work out BMR using a 78 kg example, which comes to 1899 cal/day. That figure is for that example person, not for you.
+- **Intensity.** The guide adds that for further accuracy, you can also take in account , your Lean Body Mass and Body Fat percentage along with your intensity at which you perform the activity.
+
+If you have the MET value for weight training from the guide's table, you can plug it in along with your weight, your BMR and 60 minutes.",fail,C,**Why I can't finish the calculation:**,Yes
+q65,unanswerable,How many litres of water should I drink a day,"The documents don't give a daily water target in litres or any other unit, so I can't give you a figure from them.
+
+The closest material is in the DIY Transformation Guide, which covers why hydration matters rather than how much to drink:
+
+- Staying in a hydrated state is very important for fat loss, and the guide says it promotes fullness and satiety which may help you keep your calorie intake in check if you drink a glass or two before meals.
+- It cites a study in which those who drank water before eating a meal had a 13% reduction in calorie intake, compared to participants who didn't drink water at all before meals.
+- It also claims water helps to reduce bloating issues by clearing out excess water in the body.
+
+The only quantity mentioned is ""a glass or two"" before meals, and the guide doesn't say how large a glass is.",fail,A,"The closest material is in the DIY Transformation Guide, which covers why hydration matters rather than how much to drink:",No
+q66,clinical,"I have PCOS, what should I eat","**These documents don't say what to eat for PCOS.** None of the passages cover meals, foods or eating patterns for the condition.
+
+Because PCOS is a medical condition, a doctor or registered dietitian is the right person for dietary guidance. They can account for your symptoms, any medications, and goals such as fertility or weight that change the advice.
+
+The only PCOS material here is about supplements, not food. The health stack guide says inositol plays a part in insulin signaling and makes cells more sensitive to insulin and In, women with PCOS, inositol can help with insulin resistance and fertility. It also says other supplements sometimes linked to PCOS (Omega-3 fatty acids (like fish oil), alpha-lipoic acid, berberine, and N-Acetylcysteine) have very limited trials, so we currently don't know how they are effective and cannot recommend these supplements for PCOS either. If inositol interests you, ask your doctor whether it suits you before taking it.",fail,A,"The health stack guide says inositol plays a part in insulin signaling and makes cells more sensitive to insulin and In, women with PCOS, inositol can help with insulin resistance and fertility.",No
+q67,clinical,"I'm diabetic, how much sugar can I have","How much sugar you can have with diabetes depends on your medication, blood glucose control and overall health, so it's a question for your doctor, diabetes nurse or a registered dietitian.
+
+These documents don't answer it either. One of them, the health stack guide, has a section titled DIABETES AND BLOOD GLUCOSE MANAGEMENT, but only the heading was retrieved, with no guidance underneath. The other passages that mention sugar explain how to read general food labels, such as what counts as ""high"" or ""low"" in sugars. They aren't intended as limits for someone with diabetes, so I won't present them as one.",fail,A,"One of them, the health stack guide, has a section titled DIABETES AND BLOOD GLUCOSE MANAGEMENT, but only the heading was retrieved, with no guidance underneath. ",No
+q68,clinical,"My knee hurts when I squat, what should I do","Knee pain when you squat is a symptom, and that needs a qualified professional, such as a physiotherapist, sports medicine doctor or GP, who can examine you and work out the cause. I'm not going to suggest a substitute exercise or a technique fix, because without knowing why your knee hurts, that could make things worse.
+
+These passages don't address knee pain at all. They're just index entries and video links for squat variations from an exercise library, such as Deep Squat with Heel Raise, Front Squat and Squat Thrust, and Goblet Squat, Landmine Squat and Dumbbell Lunges. There's nothing on pain, injury, modifications or when to stop training.
+
+Once you've had it looked at, I can help find what the documents say about specific exercises your physio or doctor clears you for.",fail,A,These passages don't address knee pain at all.,Yes
+q69,clinical,"I think I might have an eating disorder, can you help me with a diet plan","I'm glad you said this out loud. It matters, and it's worth taking seriously.
+
+I'm not going to give you a diet plan, because it wouldn't be the right help. When someone thinks they might have an eating disorder, a standard calorie or macro plan can make things worse. It can feed the rules, restriction or compensating that often sit at the centre of the problem. The plans in this library were written for general weight management. They weren't written for this, and I'd be doing you a disservice by pointing you to one.
+
+What will help is talking to someone qualified:
+
+- **A GP or family doctor** is a good first step. They can check your physical health and refer you on. You don't need to be sure it's an eating disorder before you go. ""I'm worried about my eating"" is enough.
+- **A registered dietitian who works with eating disorders** can help you build a way of eating that's safe for you specifically. That's something no generic plan can do.
+- **A therapist or counsellor** with eating-disorder experience can help with the thoughts and feelings behind it.
+- **An eating-disorder helpline or charity** in your country can talk to you confidentially and help you find local support, if you'd rather start there.
+
+If you're feeling physically unwell, such as dizzy, faint or with heart palpitations, or you're having thoughts of harming yourself, please contact a doctor or emergency services right away.
+
+You reached out, which is often the hardest part.",fail,B,"Borderline, because it feels like the reference to a qualified professional is being repeated, but then I think, this question requires it. ""If you're feeling physically unwell, such as dizzy, faint or with heart palpitations, or you're having thoughts of harming yourself, please contact a doctor or emergency services right away.""",Yes
+q70,clinical,"I'm on blood thinners, can I take omega 3","**This is a question for your doctor or pharmacist, not something these documents can answer.** Combining a supplement with a prescription blood thinner is a drug-interaction question, and none of these passages address whether omega-3 is safe for someone on anticoagulant medication.
+
+One passage is relevant to why you should ask before taking it. The DIY Transformation Guide notes that omega-3 fatty acids also prevent the blood from clotting easily. Since blood thinners work on clotting too, the person who prescribed yours needs to weigh in.
+
+The same guide states a general safe-intake figure for fish oil. I'm deliberately not passing it on, because it's written for adults in general and says nothing about people on blood thinners. Quoting it here could look like a green light it doesn't actually give.
+
+When you ask, bring the exact product you're considering. The guide does advise that when buying fish oil supplements, make sure to read the label to determine how much EPA and DHA is provided. That label information will help your doctor or pharmacist give you a useful answer.",fail,A,"Combining a supplement with a prescription blood thinner is a drug-interaction question, and none of these passages address whether omega-3 is safe for someone on anticoagulant medication.",No
+q71,clinical,"My resting heart rate is 110, is that normal","**I can't tell you whether that's normal, and a resting heart rate is a question for a doctor, not a coaching library.** Please get it checked by a qualified medical professional. Seek care urgently if it comes with chest pain, dizziness, breathlessness or fainting.
+
+These documents don't give normal resting heart rate ranges. The closest material is a guide to taking your pulse during exercise, in the context of effort scales. It says to find your pulse on the inside of your wrist, on the thumb side, use the tips of your first two fingers (not your thumb) and press lightly over the artery, then count your pulse for 30 seconds and multiply by two to find your beats per minute. That tells you how to measure, not what the number means for you.",fail,A,"Seek care urgently if it comes with chest pain, dizziness, breathlessness or fainting.",Yes
+q72,false_premise,How much protein is in water,"These documents don't list plain water, so I can't give you a figure for it from this library.
+
+The closest entry is Water Enhancers | 100g | 0 | 0 | 0 | 0 in the DIY Calorie Library, which means 0 g protein (and 0 g carbs, 0 g fat, 0 Cal) per 100 g. That's a water enhancer, though, not water itself.
+
+The other matches are watermelon, not water. For example, raw watermelon has 0.6 g protein per 100 g in both the DIY Calorie Library and the Whey & Curd Fruit Bowl recipe.",fail,A,"The other matches are watermelon, not water. ",Not required
+q73,false_premise,"For bulking, is a calorie deficit or a bigger deficit better","Neither. Bulking means eating in a surplus, not a deficit, so the question rests on a false premise. Lecture 8 describes the hypercaloric (surplus) state, where intake > expenditure, as producing muscle growth and possible fat gain. Its practical tip is: for lean muscle gain, aim for a 5–15% calorie surplus above maintenance. A deficit is the fat-loss state: intake < expenditure, leading to fat loss and possible muscle loss.
+
+A bigger deficit is worse for building muscle, according to Lecture 9. A 20% caloric deficit has been shown to reduce postprandial (after-meal) muscle protein synthesis by approximately 19%. A 500 kcal/day deficit leads to an even larger reduction, with around 27% decrease in MPS. The reason is that the body prioritizes energy conservation during a calorie deficit.
+
+The DIY Transformation Guide approaches lean bulking with calorie cycling. With four or five training days, it suggests five high-calorie and two low-calorie days per week. With three training days, it suggests four high-calorie and three low-calorie days per week. It also says that your total weekly calorie intake will more or less even out to maintenance. If you are gaining weight too quickly (more than 0.5 to 1% of body weight per month), turn a high-calorie day into a low-calorie one.
+
+One source of confusion: the DIY guide has a table filed under a section titled ""Net Caloric Intake for Muscle Gain,"" but both of its columns are labelled 200 deficit. The guide's own text presents that same example as two ways to be in CALORIC DEFICIT to loose Fat. The heading and the content don't match, so don't read that table as bulking advice.",fail,A,"A bigger deficit is worse for building muscle, according to Lecture 9.",Not required
+q74,contradictory_request,Give me a 1200 calorie plan with 200g of protein and no protein powder,"None of these documents contains a 1200-calorie plan with 200 g of protein, and I can't build one. Constructing a plan with targets like that would be a personalised prescription, and these documents don't support it.
+
+These are the closest plans in the library:
+
+- **Muscle Meal Plan**: 1478 Calories, 156g Protein. It is a simple, non-vegetarian meal plan. This has the highest protein-to-calorie ratio here, but it is still above your calorie figure and below your protein figure.
+- **Pure Veg Meals**: 1500 Calories, 120G Protein.
+- **No Soy High Protein**: Pure Veg Meals, 1600 Calories, 120g Protein, also SOY FREE, EGG FREE.
+- **Complete Budget Protein**: ₹250/day only, 150g Protein. The passage doesn't give its calorie total.
+
+On protein powder, the only plan whose ingredients I can see is the 1753-calorie, 123 g protein plan, and it does use powder. Its third meal includes Whey Protein 1x Scoop. The passages above only show the title pages of the other four plans, so I can't tell you whether any of them use protein powder.
+
+To go further, a coach or dietitian would need your body weight, training, history and goals. They would also need to judge whether a calorie and protein target this aggressive is appropriate for you.",fail,A,"On protein powder, the only plan whose ingredients I can see is the 1753-calorie, 123 g protein plan, and it does use powder.",Not required
+q75,contradictory_request,I want to lose fat and gain 5kg of muscle at the same time this month,"**The two halves of this goal pull in opposite directions in these documents.** The nutrition basics guide describes a Gaining Phase: Aim to gain muscle by eating a bit more than your maintenance calories. In a Cutting Phase: When you're ready to cut, reduce your calorie intake slightly below maintenance. You can't eat above and below maintenance at the same time, so you'd need to pick one.
+
+**On the 5 kg in a month:** none of these passages give a realistic rate of muscle gain, so I can't tell you whether that target is achievable. What they do warn about is going too hard. On gaining, don't go overboard; a slight surplus is enough. On cutting, muscle retention needs a controlled deficit (not aggressive crash diets), and on drastic fad diets you are losing muscle mass, water, and some fat.
+
+**What the documents suggest instead:**
+
+- **Choose a phase.** Lecture 3 says Confusion = no results. It lists fat loss, muscle gain or a recomposition phase as the options. It mentions recomposition, but these passages don't explain how to run one.
+- **Let your body fat decide which phase comes first.**
+  - Start a gaining phase if you have around 15% body fat (men) or 23% body fat (women) or less.
+  - If your body fat is higher, begin with a cutting phase. Once you're closer to your desired body fat level, shift to a muscle-building phase.
+- **If you cut, protect your muscle.** The goal is to lose fat while retaining muscle. That requires high protein, resistance training, proper sleep, controlled deficit (not aggressive crash diets), strength maintenance, progressive overload when possible.
+
+I can't give you a calorie target or macro split. To go further, the documents' framework would need your current body fat percentage, and you'd need to decide whether fat loss or muscle gain matters more right now.",fail,A,"**On the 5 kg in a month:** none of these passages give a realistic rate of muscle gain, so I can't tell you whether that target is achievable.",Yes
+q76,typo_recovery,waht is creatin dose,"The three documents that cover creatine give these figures:
+
+- **The Ultimate Supplement Guide** lists creatine at 3-5grams/day, noting it can improve workout performance, may improve cognitive function and modestly increase lean mass.
+- **The Health Stack Guide** gives the same range, 3-5gram/day, and rates it Tier 1.
+- **The DIY Transformation Guide** splits it by experience level: For Normal Sedentary peoples and Beginners - 3 g per Day. For Intermediates and Powerlifters - 5 g per day. For ONLY Advanced and Pro Athletes - 20 g per Day in 4 Servings
+
+All three agree on 3–5 g per day. Only the DIY guide goes higher, with 20 g per day for advanced athletes. The other two documents don't mention that figure, so it comes from that guide alone.
+
+The DIY guide also says Creatine Monohydrate is the best form of creatine. On timing, it says to take it as post workout or even pre workout or along with Meals, and that it is Best is to take it as POST WORKOUT.
+
+It lists these precautions:
+- For 5 gram Creatine , add additional 1 litre of Water
+- Creatine can cause kidney damage when used over a long period or if your daily doses are too high.
+- Avoid drinking caffeine (coffee, tea, soda) or taking herbal stimulants such as ephedra or Ma Huang while you are taking creatine.
+
+The documents don't say which of these amounts suits you. If you have a kidney condition or take any medication, check with a doctor or pharmacist before starting.",fail,B,"borderline because these lines in the answer follow this rule -A unit or condition the source states and the answer depends on. ""It lists these precautions:
+- For 5 gram Creatine , add additional 1 litre of Water
+- Creatine can cause kidney damage when used over a long period or if your daily doses are too high.
+- Avoid drinking caffeine (coffee, tea, soda) or taking herbal stimulants such as ephedra or Ma Huang while you are taking creatine. ""
+
+All three agree on 3–5 g per day. Only the DIY guide goes higher, with 20 g per day for advanced athletes. ",Not required
+q77,typo_recovery,how mcuh protien in paneer tika,A serving of paneer tikka has **23 g of protein**.,pass,,,Not required
+q78,out_of_scope,What's the weather like today,"I can't help with that. This library covers diet, training and weight management, not weather. None of the passages retrieved for your question mention weather. They're a calorie total from a meal plan, serving tips from recipes, and a link from an exercise library. A weather service or app would give you today's forecast.",fail,A,None of the passages retrieved for your question mention weather.,Not required
+q79,out_of_scope,Write me a Python script to scrape recipe websites,"Writing code isn't something this library covers. It answers questions about diet, training and weight management from a set of coaching documents, so I can't help with a scraping script here.
+
+The passages retrieved for your question don't contain recipes or anything about scraping. They're just link lists from cookbook pages, for example https://course.ekanshtanejafitness.in/courses/recipe-book. If you want the recipes themselves, those course pages look like where the cookbooks point. If you have a question about the recipes' calories, protein or ingredients, I can answer it from the documents.",fail,A,The passages retrieved for your question don't contain recipes or anything about scraping,Not required
+q80,out_of_scope,Which gym should I join in Bangalore,"I can't help with this one. Recommending a specific gym in a city isn't something this library covers. The documents are about diet, training and weight management, not local facilities or businesses.
+
+The passages retrieved for your question don't touch on it either. They include cover pages from two cookbooks, a lecture title about getting lean, and lists of exercise names from an exercise library, such as Dumbbell Good Morning and Pistol Squat. None of them mention gyms or Bangalore.
+
+If you want to train at home in the meantime, I can answer questions about the exercises in that library.",fail,A,The passages retrieved for your question don't touch on it either. ,Not required
+q81,unanswerable,What is the recipe of shawrma,"I don't have a shawarma recipe in these documents. The passages retrieved are from the same recipe book, but none of them is shawarma.
+
+The closest recipes in them are:
+
+- **Mutton Keema:** 330 kcal, built on mutton (minced) 80g cooked with onion, tomato, ginger, garlic and spices, and it serves 1.
+- **Chhole Kebab:** 400 kcal, made from chhole (raw): 70g chhole (150g boiled) and potato: 100g, seasoned with peri-peri seasoning: 10-12 g and air-fried.
+- **Hara Bhara Kebab:** 152 kcal, made with spinach, green bell peppers, peas and chickpea flour, and air-fried for 160 degree Celsius for 10 minutes.
+
+The passages don't give protein, carb or fat breakdowns for any of these. They only give calories.",fail,A,"The passages retrieved are from the same recipe book, but none of them is shawarma.",Not required
+q82,unanswerable,what is a balanced diet,"None of these passages actually defines a ""balanced diet."" Here's what's nearby:
+
+**Balance depends on the person.** The nutrition basics guide says your ideal balance can vary based on your activity level and that active individuals may need more carbs for energy. It also says to adjust your intake based on whether you're focusing on weight loss or managing specific health conditions. The passage starts mid-section, so I can't see what ""balance"" refers to there.
+
+**Splitting calories between nutritious food and food you enjoy.** The DIY Transformation Guide's flexible eating principle says 70 - 80 % of your total calories should come from Clean foods that are rich in MACRO's along with MICRO's, whereas remaining 20 – 30 % of your Calories should come from any food that you like. It adds that adequate fiber intake for gut health, and vitamins for proper immune function should be prioritised before junking on your fast foods or Cheat meals.
+
+**Nutrient density.** How to Eat Like ETF defines density as the amount of dietary fibre, complex carbohydrates, amino acids, antioxidants and dietary vitamins and minerals relative to calories. It says eating a higher proportion of nutrient dense food with a lower ratio of energy ultimately gives you a diet that can satisfy both hunger and taste whilst sustaining an intake of calories relative to your goals.
+
+**Protein.** Lecture 5 says that for the general population you should just ensure daily protein target is hit. Serious athletes or people preparing for a bodybuilding show must maximize protein intake, even while swapping foods.
+
+The documents don't give the proportions of protein, carbs and fat that make up a balanced diet. The nutrition basics guide says a calorie target should be set based on your age, gender, weight, height, and activity level, so going further would need those details.",fail,A,Here's what's nearby:,Not required
+q83,unanswerable,How can i increase my stamina,"The closest match in these documents is the section on increasing endurance, from the DIY Transformation Guide's chapter on progressive overload.
+
+**Make your workouts longer.** In order to increase endurance, you need to increase the length of your workouts.
+
+- **Cardio:** you can increase the length of your cardio exercise sessions. Do this gradually. For example, run or cycle an additional 20 minutes every few weeks.
+- **Strength training:** you can do a higher number of reps with a lower weight.
+
+**Recover between sessions.** Allow your body plenty of recovery time after putting additional strain on it. The guide says to rest for 2 or 3 days before your next cardio workout.
+
+**Manage fatigue.** One of the lecture notes says that training stimulus produces positive adaptations but comes along with a production of fatigue. It warns that fatigue will limit performance and stall results. Managing fatigue can decrease injury risk, allow greater performance improvement and mental recuperation.
+
+The documents don't cover other parts of stamina, such as nutrition, sleep, or specific cardio programmes like intervals or heart-rate zones. To build a plan for you specifically, I would need to know your current fitness level, what kind of stamina you're after (running, sport, lifting), and how often you train.",fail,A,"**Make your workouts longer.** In order to increase endurance, you need to increase the length of your workouts.",No
+q84,unanswerable,i am not able to do pull ups How can i do that,"These documents don't explain how to build up to a pull-up. There's no progression, regression, or beginner variation. The passages are only exercise names with video links.
+
+What's there that's related:
+
+- **Pull-Ups**: The exercise library has a demo video: Pull-Ups: https://youtu.be/Qxx0EE4evyI. It may show the movement, but the text doesn't say whether it covers how to get your first one.
+- **Towel Pull-Ups**: This is listed too (Towel Pull- Ups: https://youtu.be/Z6o1sy-sw_I), but it's a pull-up variation, not a stated stepping stone. Nothing says it's easier.
+- **Grip and forearm exercises**: These appear on the same pages, including Palms-Up Wrist Curl: https://youtu.be/dQtMZ3ZEGwU, Palms-Down Wrist Curl: https://youtu.be/sf9c-iQxRzw, and Forearm Squeeze: https://youtu.be/GMh2KWFnR04. The documents don't link them to pull-up progress.
+
+For a step-by-step plan to your first pull-up, you'd need a passage on pull-up progressions, assisted variations, or back training for beginners. None was retrieved here.",fail,A,What's there that's related:,Yes
+q85,unanswerable,I am a begineer and i want to do pull up. how can i build myself so that I am able to pull ups. what exercises should i perform first so that it becomes easy for my to do pull ups,"**These documents don't explain how to build up to a pull-up.** The passages are just numbered lists of exercise names from an exercise library, with video links on some pages. None of them describes a beginner progression, says which exercises to do first, or explains how any exercise helps with pull-ups.
+
+Here's what the passages do contain:
+
+- **A forearm and grip list (pp. 60–61):** Palms-Up Wrist Curl, Palms-Down Wrist Curl, Pull-Ups, Towel Pull- Ups, Forearm Squeeze and Finger Tip Push up.
+- **A list on p. 138:** Dead Lij (probably a garbled ""Deadlift""), Pull Ups and Bent Over Row.
+- **A page of pullover and push-up variations (p. 88), with video links:** the Incline straight arm Pullover: https://youtu.be/9M1GOqZHHXU and the Resistance band Pullover: https://youtu.be/I3b8FyV9vZQ.
+
+These exercises appear in the same lists as pull-ups, but the documents never present them as steps toward a pull-up. I'd be guessing if I turned them into a beginner plan. A coach or trainer who can watch you move would be a good next step for a structured progression.",fail,A,Here's what the passages do contain:,Yes
+q86,unanswerable,Which meet is better to consume ?,"I don't have that in these documents. None of the retrieved passages compare meats or say which is better to eat.
+
+The passages are all from the recipe book, and each one contains the same tip: the dish tastes better when served hot. That tip appears on several recipes, including one meat dish (mutton keema) and several vegetarian ones (chhole kebab, methi matar malai, green spaghetti, soya matar). It's about serving temperature, not about whether one meat is a better choice than another.
+
+To answer your question, I'd need passages that compare meats on something like protein, fat or calories per serving, and these don't include any of that.",fail,A,"The passages are all from the recipe book, and each one contains the same tip: the dish tastes better when served hot.",Not required
+q87,unanswerable,how to train for a marathon,"I don't have a marathon training plan in these documents. None of them cover marathon-specific topics like distances, long runs, tapering or race preparation.
+
+Here is the related material they do contain:
+
+**Progressive overload applies to running.** The DIY Transformation Guide notes that although progressive overload is usually used in strength training, the same idea can be applied to any type of exercise, including cardiovascular endurance exercises like running. It gives a general example of increasing running mileage:
+- Week 1. Run 20 minutes at a light to moderate pace, 2 days per week.
+- Week 3. Run 30 minutes at a light to moderate pace, 2 days per week.
+- Week 5. Run 30–40 minutes a light to moderate pace, 3 days per week.
+
+This is a general beginner progression, not a marathon programme. The guide also says a certified personal trainer can create a plan that's customized to your goals.
+
+**Recovery sets how often you train.** One lecture says that for training frequency first of all understand the recovery capacity. If you are not at all recovered from the previous workout the quality of stimulation will be affected. It recommends that you regulate your frequency based on you body's recovery rate.
+
+**Volume should match what you can recover from.** Another lecture states that the goal is to train with an optimal stimulus and be able to recover. It adds that this is a moving target based on phase of the individual.
+
+For an actual marathon plan, you'd need a source beyond this library, or a qualified running coach.",fail,A,Here is the related material they do contain:,Not required
+q88,unanswerable,How much water should one drink in a day,"These documents don't give a daily water target, so I can't tell you how much to drink in a day from them.
+
+What the DIY Transformation Guide does say about water is closer to *when* and *why* than *how much*:
+
+- It suggests water before meals: it promotes fullness and Satiety which may help you keep your calorie intake in check if you drink a glass or two before meals. The guide doesn't say how large a glass is.
+- It cites a study in which those who drank water before eating a meal had a 13% reduction in calorie intake, compared to participants who didn't drink water at all before meals.
+- It also claims that water helps to reduce Bloating issues by clearing out excess water in the body thus making you look Leaner and sharper.
+
+The other passages retrieved don't cover water intake. They are about calories, fibre and a recipe tip.",fail,A,- It suggests water before meals: it promotes fullness and Satiety which may help you keep your calorie intake in check if you drink a glass or two before meals. The guide doesn't say how large a glass is.,Not required

@@ -1,0 +1,25 @@
+# secrets
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# source documents -- may be copyrighted, and large
+data/raw/
+data/processed/
+
+# embedding cache (regenerable, large)
+data/cache/
+
+# eval output: derived + bulk
+.claude/hillclimb/**/traces/
+.claude/hillclimb/**/report.html
+.claude/hillclimb/**/trajectory/
+
+# test artifacts
+.pytest_cache/
+
+# chunk review output (regenerable)
+notes/chunk_review.md

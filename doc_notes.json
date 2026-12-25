@@ -1,0 +1,21 @@
+{
+  "_README": [
+    "Per-document facts that the document itself fails to state on every page.",
+    "Matched by substring against a PDF's path relative to data/raw.",
+    "",
+    "'ocr_hint' is appended to the OCR prompt for that document, so the",
+    "transcription comes out correctly labelled at the source.",
+    "'chunk_note' is prepended to every TABLE chunk from that document, so a",
+    "retrieved table still carries the fact even if the page didn't.",
+    "",
+    "This file is Kushagra's to extend: each entry is a judgment about what a",
+    "reader needs to know to read a table correctly. Add one whenever the chunk",
+    "dump shows a table that is ambiguous standing on its own."
+  ],
+  "DIYCalorieLibraryUpdated.pdf": {
+    "why": "The 'MACROS (G)' header spans three columns. Sub-headers (Carbs/Fats/Protein) are printed ONLY on page 2; pages 3-19 leave them blank. Confirmed by cross-checking values: Lays 100g = 53.4 carbs / 33.8 fat / 6.4 protein. Also: ~3% of 582 data rows have character-interleaved food NAMES ('cBhinipgso Madangels') though their numbers are correct, so those rows are not findable by name. Page-level detection cannot see this (a few bad cells in an otherwise clean table), hence always_ocr. ~20 pages, ~$0.70.",
+    "ocr_hint": "IMPORTANT: in this document the merged 'MACROS (G)' header spans three columns which are, in left-to-right order: Carbs (g), Fats (g), Protein (g). Most pages do not print these sub-headers. Always emit the header row as: | Food Item | Serving Size | Carbs (g) | Fats (g) | Protein (g) | Total Calories (Cal) |",
+    "chunk_note": "Calorie library (Team ETF). Macro columns are, in order: Carbs (g), Fats (g), Protein (g). Values are per the stated serving size; some are estimates.",
+    "always_ocr": true
+  }
+}

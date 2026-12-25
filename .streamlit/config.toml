@@ -1,0 +1,7 @@
+# Without this, `streamlit run` stops on first launch at an interactive
+# "Email:" onboarding prompt and never starts the server.
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

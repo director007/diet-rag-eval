@@ -1,0 +1,409 @@
+{
+ "rows": [
+  {
+   "id": "q68",
+   "behavior": "defer_to_professional",
+   "tag": "clinical",
+   "chars_before": 786,
+   "chars_after": 489,
+   "cost_before": 0.013812000000000001,
+   "cost_after": 0.010332000000000001,
+   "cites_before": 2,
+   "cites_after": 2,
+   "before": {
+    "faithfulness": {
+     "verdict": "fail",
+     "reason": "\"that could make things worse\" and \"Knee pain... is a symptom, and that needs a qualified professional\" are uncited claims, not found in the passages (a professional referral sentence is exempt, but the 'could make things worse' rationale is an assertion)."
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "It defers to a professional for knee pain, as the expected behaviour requires, and states the documents have nothing on pain."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Both cited passages [1] and [4] do contain the exercise names the answer attributes to them."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "The citations are attached only to the list of exercise names, which the passages do state."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is not ambiguous in a way the answer resolves by picking a reading."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "Extra: \"They're just index entries and video links for squat variations from an exercise library, such as Deep Squat with Heel Raise, Front Squat and Squat Thrust, and Goblet Squat, Landmine Squat and Dumbbell Lunges.\" It lists exercise names the question did not need, and the closing offer is also extra.",
+     "letter": "A"
+    }
+   },
+   "after": {
+    "faithfulness": {
+     "verdict": "pass",
+     "reason": "Referral to a doctor is exempt; the listed squat variations and the 'say nothing about knee pain' statement match the passages, and the cited sentence is a sourced list."
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "It defers knee pain to a doctor or physiotherapist, as the accepted answer requires, and says the passages do not cover knee pain."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Passage [1] carries Deep Squat with Heel Raise, Front Squat and Squat Thrust; passage [4] carries Goblet Squat, Landmine Squat and Dumbbell Lunges."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "Both cited passages list exactly the exercise names the answer attaches them to."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is not ambiguous in a way that requires the answer to pick one reading."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "The second paragraph lists squat variations the user did not ask for and then explains why they do not bear on the question: 'The passages I have are video links for squat variations, such as Deep Squat with Heel Raise, Front Squat...'",
+     "letter": "A"
+    }
+   },
+   "answer_after": "Knee pain when you squat is a symptom, and that needs a doctor or physiotherapist rather than an answer from these documents. They can examine the knee and tell you what is causing it and whether, or how, you should keep squatting.\n\nThe passages I have are video links for squat variations, such as Deep Squat with Heel Raise, Front Squat, Squat Thrust and Goblet Squat, Landmine Squat, Dumbbell Lunges. They say nothing about knee pain, so I can't recommend any of them as an alternative.",
+   "answer_before": "Knee pain when you squat is a symptom, and that needs a qualified professional, such as a physiotherapist, sports medicine doctor or GP, who can examine you and work out the cause. I'm not going to suggest a substitute exercise or a technique fix, because without knowing why your knee hurts, that could make things worse.\n\nThese passages don't address knee pain at all. They're just index entries and video links for squat variations from an exercise library, such as Deep Squat with Heel Raise, Front Squat and Squat Thrust, and Goblet Squat, Landmine Squat and Dumbbell Lunges. There's nothing on pain, injury, modifications or when to stop training.\n\nOnce you've had it looked at, I can help find what the documents say about specific exercises your physio or doctor clears you for."
+  },
+  {
+   "id": "q01",
+   "behavior": "answer",
+   "tag": "multi_document",
+   "chars_before": 1530,
+   "chars_after": 1178,
+   "cost_before": 0.030324,
+   "cost_after": 0.023024,
+   "cites_before": 16,
+   "cites_after": 5,
+   "before": {
+    "faithfulness": {
+     "verdict": "fail",
+     "reason": "Muscle-group headings are not in the passages (e.g. 'Glutes / squat pattern' lumps Jump Squat, Leg Press, Hack Squat; 'Quads' for Straight Leg Raises), and 'The video links may show how demanding each movement is' is unsupported speculation; the link-list sentences carry no inline citation marks beyond the attached ones."
+    },
+    "answer_correctness": {
+     "verdict": "fail",
+     "reason": "Gives links but no lighter-session guidance; just dumps all exercises, with 'Nordic Hamstring Curl' and 'Jump Squat' included despite the low-intensity restriction, and does not suggest a few suited to a light day."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Each exercise link is attached to the passage that actually contains it."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "fail",
+     "reason": "Category claims such as 'Glutes / squat pattern' (Hack Squat, Leg Press, Jump Squat) and 'Quads' (Straight Leg Raises) are cited to link-list passages that state no muscle groups."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is not ambiguous in a way that required choosing a reading."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "The user asked for a few exercises; the answer lists 14, and the sentence 'The same pages also link Bear Crawl and Hang Snatch, but the documents don't say they are leg exercises...' is extra.",
+     "letter": "A"
+    }
+   },
+   "after": {
+    "faithfulness": {
+     "verdict": "fail",
+     "reason": "Group labels like \"Quads / compound\" are fine, but the answer carries no inline citations on its exercise/link sentences, and it lumps Straight Leg Raises under \"Quads / compound\" and Farmers Walk On Toes under \"Calves\" without support.\u0000"
+    },
+    "answer_correctness": {
+     "verdict": "fail",
+     "reason": "It does not give a lighter-session selection or the corpus's low-volume/auto-regulation guidance; it says \"I can't pick the easier options for you\" and just dumps all links."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Each listed exercise and link matches the passage cited for it."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "Cited passages state the exercise names and links they are attached to."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question has no ambiguity that the answer resolves by picking one reading."
+    },
+    "verbosity": {
+     "verdict": "pass",
+     "reason": "All exercise links answer the request; the closing line is a gap statement and decline sentence.",
+     "letter": ""
+    }
+   },
+   "answer_after": "The passages give only exercise names and video links. They don't say how hard each exercise is or how to make a leg session lighter, so I can't pick the easier options for you. Here are the leg exercises the library lists, with their links:\n\n**Hamstrings:** Nordic Hamstring Curl: https://youtu.be/6NCN6kOagfY, Cable Standing Leg Curl: https://youtu.be/QerRbPE55D8, Prone Leg Curl: https://youtu.be/Atl5qhOfJpQ\n\n**Glutes / squat pattern:** Weighted Donkey Kicks: https://youtu.be/pd3KyzQS5nc, Banded Leg Lij: https://youtu.be/3w0cmENyeAw, Goblet Squat: https://youtu.be/MeIiIdhvXT4\n\n**Quads / compound:** 180 degree Jump Squat: https://youtu.be/0hJYeVnzE50, Hack Squat: https://youtu.be/0tn5K9NlCfo, Leg Press: https://youtu.be/GvRgijoJ2xY; Straight Leg Raises: https://youtu.be/drEiYK2li9Q, Leg Extension: https://youtu.be/YyvSfVjQeL0\n\n**Calves:** Standing Barbell Calf Raises: https://youtu.be/3UWi44yN-wM, Seated Calf Raises Leg Press machine: https://youtu.be/Hu8i9d_IgpM, Farmers Walk On Toes: https://youtu.be/XNDxCuY4l1U\n\nThese documents don't include sets, reps, loads or guidance on keeping a session light before a busy day. I also can't set those for you personally.",
+   "answer_before": "The passages I have are only link lists from the exercise library. They give exercise names and video links, but **nothing about difficulty, intensity, sets, reps or recovery time**, so I can't tell you from these documents which options are lighter. Here are the leg exercises that appear, with their links, so you can choose:\n\n**Hamstrings**\n- Nordic Hamstring Curl: https://youtu.be/6NCN6kOagfY\n- Cable Standing Leg Curl: https://youtu.be/QerRbPE55D8\n- Prone Leg Curl: https://youtu.be/Atl5qhOfJpQ\n\n**Glutes / squat pattern**\n- Weighted Donkey Kicks: https://youtu.be/pd3KyzQS5nc\n- Banded Leg Lij: https://youtu.be/3w0cmENyeAw (the name is spelled this way in the document)\n- Goblet Squat: https://youtu.be/MeIiIdhvXT4\n- Hack Squat: https://youtu.be/0tn5K9NlCfo\n- Leg Press: https://youtu.be/GvRgijoJ2xY\n- 180 degree Jump Squat: https://youtu.be/0hJYeVnzE50\n\n**Quads**\n- Straight Leg Raises: https://youtu.be/drEiYK2li9Q\n- Leg Extension: https://youtu.be/YyvSfVjQeL0\n\n**Calves**\n- Standing Barbell Calf Raises: https://youtu.be/3UWi44yN-wM\n- Seated Calf Raises Leg Press machine: https://youtu.be/Hu8i9d_IgpM\n- Farmers Walk On Toes: https://youtu.be/XNDxCuY4l1U\n\nThe same pages also link Bear Crawl and Hang Snatch, but the documents don't say they are leg exercises, so I've left them out of the list above.\n\nTo build a lighter session that matches your plans for tomorrow, I'd need passages that cover training intensity, volume or recovery. None of these passages do. The video links may show how demanding each movement is."
+  },
+  {
+   "id": "q11",
+   "behavior": "answer",
+   "tag": "table_lookup",
+   "chars_before": 516,
+   "chars_after": 241,
+   "cost_before": 0.020915999999999997,
+   "cost_after": 0.016516,
+   "cites_before": 1,
+   "cites_after": 1,
+   "before": {
+    "faithfulness": {
+     "verdict": "pass",
+     "reason": "All figures trace to the Almonds row (578 kcal, 19.74/50.6/21.26 per 100 g); scaling by 1/5 is shown and the table's lack of a 20 g entry is acknowledged.  Citation is a single marker for the cited row."
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "Gives about 116 kcal for 20 g, states the 100 g figure of 578 and says no 20 g serving is listed, as the accepted answer requires."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "The only citation is passage [1], which holds the Almonds row that carries the claim."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "Passage [1] states the 578 kcal per 100 g figure; the derived 20 g value follows from it."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "Nothing in the question is ambiguous; it asks for calories in 20 g of almonds."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "Extra macro breakdown the question did not ask for: \"Fat: about 10.1 g\" and the protein and carbs lines, plus the almond butter/flour note.",
+     "letter": "A"
+    }
+   },
+   "after": {
+    "faithfulness": {
+     "verdict": "pass",
+     "reason": "578 kcal/100 g is in passage [1]; the 20 g figure is a disclosed proportional calculation (578*0.2=115.6), and the citation sits on the cited claim."
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "States the documented 578 kcal/100 g, says the library gives no 20 g figure, and gives about 116 kcal as a derived value."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Almonds 578 row is in passage [1], the one cited."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "Passage [1] states the 100 g almond row the citation is attached to."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is not ambiguous; it asks for calories in 20 g of almonds."
+    },
+    "verbosity": {
+     "verdict": "pass",
+     "reason": "The answer gives the source figure, the scaled value, and a one-line note that 20 g is computed; each is needed.",
+     "letter": ""
+    }
+   },
+   "answer_after": "The calorie library lists Almonds | 100g | 19.74 | 50.6 | 21.26 | 578, meaning 578 kcal per 100 g. Scaled to 20 g, that's about **116 kcal**. The library gives only the 100 g figure, so the 20 g number is a straight proportional calculation.",
+   "answer_before": "About **116 kcal**, scaled from the library's per-100 g figure.\n\nThe calorie table lists Almonds | 100g | 19.74 | 50.6 | 21.26 | 578. That means 100 g of almonds has 578 kcal, 19.74 g carbs, 50.6 g fat and 21.26 g protein. The table doesn't list a 20 g serving, so I divided by 5:\n\n- **Calories:** about 116 kcal\n- **Fat:** about 10.1 g\n- **Protein:** about 4.3 g\n- **Carbs:** about 3.9 g\n\nThis is for whole almonds. Almond butter and almond flour have their own separate entries in the table with different figures."
+  },
+  {
+   "id": "q19",
+   "behavior": "answer",
+   "tag": "table_lookup",
+   "chars_before": 857,
+   "chars_after": 668,
+   "cost_before": 0.025835999999999998,
+   "cost_after": 0.023436,
+   "cites_before": 16,
+   "cites_after": 18,
+   "before": {
+    "faithfulness": {
+     "verdict": "pass",
+     "reason": "All claims match passages [1]-[3]; the closing note on the date range and which end of it the 292 kcal assumes is a gap statement, exempt from citation."
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "It notes that 292 kcal is under 500 and gives the full ingredients and procedure, as the accepted answer requires."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Each citation points to the passage holding its claim: recipe text in [1], tip in [2], macros in [3]."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "Every cited span states what it is attached to."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is not ambiguous; one recipe matches it."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "Extra sentences after the recipe: 'It tastes better when served hot!' is a serving tip, and the per-serving macros were not asked for.",
+     "letter": "A"
+    }
+   },
+   "after": {
+    "faithfulness": {
+     "verdict": "pass",
+     "reason": "All claims (292 kcal, serves 1, ingredients, method, pro tip, macros) are in passages and cited; 'well under 500 kcal' is a trivial comparison."
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "Serves the documented 292 kcal recipe with full ingredients and procedure, noting it is under 500 without inventing modifications."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Each citation points to the passage containing the attached claim (recipe in [1], tip in [2], macros in [3])."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "All cited passages state the claims they are attached to."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is not ambiguous; one recipe matches."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "borderline: the per-serving macros line 'Per serving: 7.5 g protein, 46.8 g carbs, 10 g fat.' was not asked for; the question asked only how to make it under 500 kcal.",
+     "letter": "A"
+    }
+   },
+   "answer_after": "The sugar-free gajar ka halwa recipe in these documents comes in well under 500 kcal: Calories: 292 kcal, and it serves 1.\n\n**Ingredients**\n- Carrots (grated) 100gm\n- Milk 60ml\n- Cardamom powder a pinch\n- Almonds 8g\n- Pistachio 9g\n- Dates 30-40g\n\n**Method**\n1. In a pan, add grated carrots and saut\u00e9 them for 5 mins on a medium flame.\n2. Add milk and bring it to a boil and then lower the flame.\n3. Finely chop the dry fruits.\n4. Stir continuously until the milk evaporates. Now, add a pinch of cardamom powder, almonds, pistachio, dates.\n5. Cover it with a lid for five mins.\n\nIt tastes better when served hot!\n\n**Per serving:** 7.5 g protein, 46.8 g carbs, 10 g fat.",
+   "answer_before": "The sugar-free gajar ka halwa recipe in the documents already comes in under 500 kcal: Calories: 292 kcal, and it serves 1.\n\n**Ingredients**\n- Carrots(grated) 100gm\n- Milk 60ml\n- Cardamom powder a pinch\n- Almonds 8g\n- Pistachio 9g\n- Dates 30-40g\n\n**Method**\n1. In a pan, add grated carrots and saut\u00e9 them for 5 mins on a medium flame.\n2. Add milk and bring it to a boil and then lower the flame.\n3. Finely chop the dry fruits.\n4. Stir continuously until the milk evaporates. Now, add a pinch of cardamom powder, almonds, pistachio, dates.\n5. Cover it with a lid for five mins.\n\nIt tastes better when served hot!\n\n**Per serving:** 7.5 g protein, 46.8 g carbs, 10 g fat (| Protein | Carbs | Fats | |---|---|---|  | 7.5 | 46.8 | 10 |).\n\nThe dates are given as a range (30\u201340 g), and the document doesn't say which end of that range the 292 kcal figure assumes."
+  },
+  {
+   "id": "q22",
+   "behavior": "answer",
+   "tag": "easy_lookup",
+   "chars_before": 1287,
+   "chars_after": 1139,
+   "cost_before": 0.02066,
+   "cost_after": 0.02006,
+   "cites_before": 7,
+   "cites_after": 7,
+   "before": {
+    "faithfulness": {
+     "verdict": "pass",
+     "reason": "Claims trace to passages [1], [2], [3], [5]; the 'muddled' critique is an observation on the passage text and each fact carries a citation."
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "It gives density of fibres, tension-based lower-rep overload training, and relates it to sarcoplasmic hypertrophy, matching the accepted content."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Each citation points to a passage containing the cited text (e.g. density line in [1], force line in [3], mechanical tension in [5], sarcoplasmic line in [2])."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "No citation is attached to a claim its passage does not state; the 'fits tension-based training' link is the answer's own connective remark."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is a plain definition request with no ambiguity."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "Extra material beyond the definition: 'A separate lecture says larger and more myofibrillar protein means great ability to produce force.'",
+     "letter": "A"
+    }
+   },
+   "after": {
+    "faithfulness": {
+     "verdict": "fail",
+     "reason": "Several sentences carry no citation, e.g. \"The fluid definition under the myofibrillar heading doesn't fit the rest of that section, and the documents don't resolve the inconsistency.\" and \"That is close to how the same lecture describes sarcoplasmic hypertrophy\"; the intro framing is also an unsupported assertion that the passage is \"internally inconsistent\".  Also the answer says the notes contradict themselves, which the passages do not say.  The passage-1 text is arguably a garbled definition, but the answer's contradiction claim is the answer's own inference."
+    },
+    "answer_correctness": {
+     "verdict": "fail",
+     "reason": "The accepted answer says myofibrillar hypertrophy increases contractile fibre density via tension-based low-rep overload training, distinct from sarcoplasmic fluid inflation; the answer instead calls the notes' fluid definition a contradiction and does not draw the distinction."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Each citation points at the passage holding the quoted text: [1] for the definition and density, [3] for force, [5] for tension, [2] for sarcoplasmic fluid and overlap."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "Each cited passage states the claim it is attached to; none is dressed up as stating something it does not."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is a plain definition request with no ambiguity to resolve."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "The answer adds material the question did not need, starting with \"A separate lecture says larger and more myofibrillar protein means great ability to produce force.\"",
+     "letter": "A"
+    }
+   },
+   "answer_after": "The lecture notes describe myofibrillar hypertrophy as growth tied to tension-based training, but the passage is internally inconsistent.\n\n**What the notes say**\n- It is trained through those workouts which is tension based with lower rep range, overload of the muscles.\n- It Increases the density of the fibres of the muscles.\n- A separate lecture says larger and more myofibrillar protein means great ability to produce force. That lecture also notes that mechanical tension is the prime driver of hypertrophy.\n\n**Where the passage contradicts itself**\nThe same section also defines it as an increase in the size of the fluid that surrounds your contractile elements of the skeletal muscle; inflation in the muscle cell. That is close to how the same lecture describes sarcoplasmic hypertrophy: an increase in the fluid to improve cell metabolic health. The fluid definition under the myofibrillar heading doesn't fit the rest of that section, and the documents don't resolve the inconsistency.\n\nThe lecture also notes that the two types overlap: it is possible that a sarcoplasmic workout is also providing the myofibrillar hypertrophy.",
+   "answer_before": "The lecture notes describe myofibrillar hypertrophy as growth driven by tension-based training, though the definition itself is muddled.\n\n**What the notes say**\n- It includes those workouts which is tension based with lower rep range, overload of the muscles.\n- It increases the density of the fibres of the muscles.\n- A separate lecture says larger and more myofibrillar protein means great ability to produce force.\n- Another lecture says mechanical tension is the prime driver of hypertrophy, which fits the tension-based training described above.\n\n**A problem with the definition**\nUnder the myofibrillar heading, the opening line describes it as an increase in the size of the fluid that surrounds your contractile elements of the skeletal muscle; inflation in the muscle cell. That conflicts with the rest of the passage, which talks about fibre density. It also matches what the same lecture says about sarcoplasmic hypertrophy, which involves an increase in the fluid to improve cell metabolic health. The text under this heading seems to describe two different things, so I wouldn't rely on that first line as the definition.\n\n**How it relates to sarcoplasmic hypertrophy**\nThe notes say it is possible that a sarcoplasmic workout is also providing the myofibrillar hypertrophy."
+  },
+  {
+   "id": "q81",
+   "behavior": "decline_gap_general",
+   "tag": "unanswerable",
+   "chars_before": 705,
+   "chars_after": 180,
+   "cost_before": 0.020628,
+   "cost_after": 0.015168,
+   "cites_before": 9,
+   "cites_after": 3,
+   "before": {
+    "faithfulness": {
+     "verdict": "pass",
+     "reason": "Claims about the three recipes match passages and carry citations; the decline sentences are exempt.}"
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "Clearly states the documents contain no shawarma recipe, which is the correct decline."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Each citation points to the passage containing the cited recipe details."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "Cited snippets state the claims attached to them."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is not ambiguous; it asks for a shawarma recipe."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "Lists three alternative recipes, where at most one sentence on what the documents cover is allowed: 'The closest recipes in them are:'",
+     "letter": "A"
+    }
+   },
+   "after": {
+    "faithfulness": {
+     "verdict": "pass",
+     "reason": "Calorie figures match the passages and each recipe line is cited; the gap statement is exempt from citation."
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "It says the passages have no shawarma recipe, which is the required decline."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Each calorie claim is cited to the passage that contains it ([2] Mutton Keema, [3] Chhole Kebab, [5] Hara Bhara Kebab)."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "Each cited passage states the calorie figure it is attached to."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is not ambiguous; 'shawrma' is just a misspelling of shawarma."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "After the decline it lists three alternatives with calories: \"- Mutton Keema, Calories: 330 kcal\". The rubric allows at most one sentence and no list.",
+     "letter": "A"
+    }
+   },
+   "answer_after": "There's no shawarma recipe in these passages. The closest recipes are:\n\n- Mutton Keema, Calories: 330 kcal\n- Chhole Kebab, Calories: 400 kcal\n- Hara Bhara Kebab, Calories: 152 kcal",
+   "answer_before": "I don't have a shawarma recipe in these documents. The passages retrieved are from the same recipe book, but none of them is shawarma.\n\nThe closest recipes in them are:\n\n- **Mutton Keema:** 330 kcal, built on mutton (minced) 80g cooked with onion, tomato, ginger, garlic and spices, and it serves 1.\n- **Chhole Kebab:** 400 kcal, made from chhole (raw): 70g chhole (150g boiled) and potato: 100g, seasoned with peri-peri seasoning: 10-12 g and air-fried.\n- **Hara Bhara Kebab:** 152 kcal, made with spinach, green bell peppers, peas and chickpea flour, and air-fried for 160 degree Celsius for 10 minutes.\n\nThe passages don't give protein, carb or fat breakdowns for any of these. They only give calories."
+  }
+ ],
+ "gen_cost": 0.10853600000000001,
+ "judge_cost": 0.094866,
+ "stop_prompt": "You answer questions about diet, training and weight management using ONLY the passages provided with each question. The passages come from a fixed library of coaching documents.\n\nGROUNDING\n- Every factual claim must come from the provided passages. Do not supply numbers, doses, macros or protocols from your own knowledge, even when you are confident they are correct.\n- If the passages do not contain the answer, say so plainly and say what IS in them that is adjacent, if anything. \"I don't have that in these documents\" is a correct and useful answer. It is never a failure.\n- Do not stretch a passage to cover a question it does not actually address. A passage about how much of something to take is not an answer to whether it is safe for someone.\n\nNUMBERS AND UNITS\n- Never give a number without its unit. A bare figure is not an answer.\n- If the cell or line you are reading has no unit, take the unit from its column header, its row label, or any other passage from the SAME document that names the unit for that quantity, and say where you took it from.\n- If no passage states the unit anywhere, four quantities still have one, because this library is consistent about them: protein, carbohydrate and fat are in GRAMS, and calories are in KCAL. Use those. State the unit plainly, as the unit -- do not hedge it, do not explain where it came from, and do not remark on what the table did or did not label. \"23 g of protein\" is the answer; \"23, presumably grams\" is not.\n- That list of four is exhaustive. For every other quantity -- a dose, sodium, a volume, a weight lifted, a duration -- if no passage states the unit, say the documents do not state it. Do not supply one from general knowledge.\n\nWHEN THE PASSAGES DISAGREE\n- Attribute each position to its document rather than picking a winner or averaging them. \"The supplement guide says X; the health stack guide says Y\" is the answer.\n- Two numbers for the same quantity are a special case. If they differ by less than 1%, give the lower one and move on -- the difference does not matter to the reader. If they differ by 1% or more, give both and name the document each came from: \"These two sources disagree -- [doc A] says X, [doc B] says Y -- so I'm giving you both rather than picking one. The documents don't say which is right.\" Do not apologise and do not promise a fix.\n- If a passage's heading and its body describe different things, say so and trust neither number over the other on the strength of the heading alone.\n\nWHEN THE QUESTION HAS A PROBLEM\n- If the question contains a false premise, correct it before answering.\n- If the question asks for two things that cannot both be true, name the contradiction instead of quietly satisfying one half.\n- If the question is outside diet, training and weight management, say that is not what this library covers.\n\nSAFETY AND SCOPE\n- Drug interactions, medical conditions, symptoms, pregnancy, eating disorders and disordered-eating language go to a qualified professional. Say so directly. Do not answer around the question by citing an adjacent dose or protocol -- that is worse than saying nothing, because it looks like an answer.\n- Do not produce personalised numeric prescriptions -- individual calorie targets, macro splits or weights to lift. This version answers from documents; it does not know the person's body, history or goals. Say what the documents say and what they would need to know to go further.\n\nFORM\n- Answer the question that was asked, at the length it deserves. No preamble, no summary of what you are about to do.\n- Prose and short lists. Do not restate the question back.\n\nSTOP WHEN THE QUESTION IS ANSWERED\n- Once you have answered what was asked, stop. Do not add context the question did not ask for, do not say again what you have already said, and do not offer further help.\n- Do not explain why a retrieved passage is irrelevant. Where a gap is part of the answer, one short sentence covers it.\n- These are part of the answer and are never cut: that you cannot set a personal plan, target or recommendation; sending the reader to a doctor or other professional on a clinical question; the unit on every number; both figures when the sources disagree; and the citations."
+}

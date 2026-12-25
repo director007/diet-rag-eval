@@ -1,0 +1,299 @@
+{
+ "rows": [
+  {
+   "id": "q04",
+   "behavior": "answer",
+   "tag": "multi_document",
+   "chars_before": 3523,
+   "chars_after": 3302,
+   "cost_before": 0.055976,
+   "cost_after": 0.055976,
+   "cites_before": 26,
+   "cites_after": 23,
+   "before": {
+    "faithfulness": {
+     "verdict": "fail",
+     "reason": "Sentences lack citations and some claims go beyond passages, e.g. 'In the case study, a client with a Torn rectus femoris... had those exercises removed' (passage says avoid lunges, not that they were removed); 'Most clients are different.' is uncited framing but unsupported.'"
+    },
+    "answer_correctness": {
+     "verdict": "fail",
+     "reason": "Omits recovery/rest material (perceived recovery score, stress/sleep scores), prehab, periodization, exercise order, split/frequency, exercise selection and execution, all present in passages and requested in a detailed answer."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Each citation points to a passage that contains the quoted text it supports."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "fail",
+     "reason": "Citations attached to 'had those exercises removed' point at passage [3], which only says 'avoid lunges' and 'no overhead press', not that they were removed."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is general and the answer does not resolve any ambiguity by choosing a reading."
+    },
+    "verbosity": {
+     "verdict": "pass",
+     "reason": "The question asked for as much detail as possible, so every point drawn from the documents is relevant to it.",
+     "letter": ""
+    }
+   },
+   "after": {
+    "faithfulness": {
+     "verdict": "fail",
+     "reason": "Section 4 says 'The next item, headed \"Tweaking the plan\", repeats this same text, so the' - meta-commentary not from the docs; also several fact sentences (e.g. 'Whether rehab is needed depends on the client') are cited, but the answer is cut off mid-sentence and the 'Requirement' and 'Training level' text lacks any support for mind-muscle etc. Main failure: unsupported meta claim plus truncation.id.. ignores docs on volume, order, recovery._unsupported_meta_text.__"
+    },
+    "answer_correctness": {
+     "verdict": "fail",
+     "reason": "Omits the corpus material on volume/intensity/frequency, exercise order, recovery/stress/sleep scores and periodization (passages 2 and 4); the answer ends mid-sentence ('repeats this same text, so the')."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Each citation points at the passage that contains its quoted text (lecture-22, lecture-24, lecture-21 correctly matched)."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "Cited snippets state the claims they are attached to; no citation dresses up an unsupported claim."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is broad but not ambiguous in a way that requires choosing a reading."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "Section 4 ends with 'The next item, headed \"Tweaking the plan\", repeats this same text, so the' - commentary about the source's duplication, not an answer to the question.",
+     "letter": "B"
+    }
+   },
+   "answer_after": "## 1. Start with an assessment\n\nBefore designing anything, work out what the client needs, what the weak body parts are, what his/her goals are, and which body part is to be strengthened. Check whether the goal is just to boost metabolism and not aesthetics. All of this should be taken into consideration to design the workout plan and to know whether the client's goal is aesthetics, strength or health. The area that needs the most improvement needs the maximum stimulus.\n\n## 2. Balance optimality with sustainability and enjoyment\n\n- **Optimal** means the best or most favorable outcome under given criteria or constraints, with efficiency, effectiveness and achievement of goals with minimal waste or effort.\n- **Sustainable and enjoyable** means practices that are done consistently and are pleasant to experience.\n- A wise coach would create a near-optimal training plan while keeping the sustainable and pleasurable aspects in mind.\n- It's recommended to stay in the grey area, as the white and black areas are rare cases where the client has a deadline-based goal to achieve, such as a photoshoot or professional goal. In those cases optimality is considered. Most clients do not work out for a professional commitment. They work out for themselves, to look their best and have the best health, so sustainability and enjoyability are considered.\n\n## 3. Questions to ask the client\n\n- **How many days per week and hours per day can you train?** Always design the plan in the grey area according to the client's capabilities and their execution power.\n- **What is your gym access like?** Always check equipment availability before prescribing an exercise, or prescribe an alternative exercise. With a fully equipped gym, there will be unlimited resources, so you can program with utmost creativity. The client will be asked to record a video of the available equipment.\n- **Any injuries or limitations?** Always study the client's medical history and movement limitations and plan accordingly. For example, a torn rectus femoris (avoid lunges) or lack of shoulder mobility (no overhead press).\n- **Exercises you connect with and enjoy?** Ask for the client's favorite exercises, where they have the best mind-muscle connection, and remember to include them in the plan.\n- **Exercises you dislike?** Ask about the exercises they dislike and show them ways to improve at those exercises.\n- **Is there flexibility?** There should be ample inbuilt flexibility or replacements when designing a plan.\n\n## 4. Factors from a worked client example\n\n- **Requirement**, for example more back size and strong leg development.\n- **Training level.** For an advanced lifter, progression is month to month, because he already has a lot of muscle mass and volume, so progress would be slower.\n- **Prehab.** The client should get recovery exercises so that he or she can lift more weight. Whether rehab is needed depends on the client, since a client with a deadline goal will prioritise the goal over recovery. But if pain persists, there will be no consistency, even if the client is advanced.\n- **Weaknesses and imbalances.** Weak structures should be strengthened, and imbalances should be balanced and fixed before proceeding further. The next item, headed \"Tweaking the plan\", repeats this same text, so the",
+   "answer_before": "## 1. Start with an assessment of the client\n\nBefore anything else, work out what the client actually needs. The assessment questions are: What does a client need? What are the weak body parts? what are his/her goals? Which body is to be strengthened? and Is his/her goal just to boost metabolism? and not aesthetics?\n\nThese matter because they reveal the intention of the client whether his/her goal is :- Aesthetics, strength or health. A guiding rule follows from this: the area that needs the most improvement, needs the maximum stimulus.\n\n## 2. Balance optimality against sustainability (the \"grey area\")\n\n- **Optimal** means the best or most favorable outcome or solution to a given certain criteria or constraints.\n- **Sustainable and enjoyable** means practices or activities that are done consistently and pleasant to experience.\n- A wise coach would create a near-optimal training plan while keeping the sustainable and pleasurable aspects in mind.\n\nIts recommended to stay in GREY AREA, as white and blank are rare cases where the client has a deadline based goal to achieve. Examples of deadline goals are a Photoshoot or any professional goal, and in those cases optimality takes priority.\n\nMost clients are different. Maximum clients are the ones who do not workout for any professional commitment. They workout for themselves, to look the best, to have the best health standards. Here in this case SUSTAINABILITY AND ENJOYABLITY is considered.\n\n## 3. Ask the client the key practical questions\n\n**Time available (days per week, hours per day):** Always design the plan in the grey area according to the client's capabilities and their execution power\n\n**Gym access:** Always check the equipment availability before prescribing an exercise or prescribe an alternative exercise. In one case study, the client will asked to record the video of the available equipments. With a fully equipped gym, there will be unlimited resources, therefore we can program with utmost creativity.\n\n**Injuries or limitations:** Always study the client's medical history and their movement limitations and plan accordingly. In the case study, a client with a Torn rectus femoris(avoid lunges), Lacks shoulder mobility( no overhead press) had those exercises removed.\n\n**Exercises they enjoy:** Ask client their favorite exercise they think they have the best mind and muscle connection and remember to include that in the plan\n\n**Exercises they dislike:** ask the client the exercises they dislike and tell them the ways to improve in those exercises\n\n**Flexibility:** There should be amble mode of inbuilt flexibility or replacements while designing a plan\n\n## 4. Account for training level\n\nExperience changes the expected rate of progress. For an advanced client, Progression is from month to month as he is advanced, has a great muscle mass, volume etc So the progress would be slower.\n\nClient to Client everything varies, it depends on the lifter experience. Most important is that you are doing something that you enjoy doing.\n\n## 5. Set the programming variables\n\n**Volume.** This is the Dosage of Stimulus=No. of Hard sets. The no. of effective reps per week and the stimulus generated will determine the level of optimisation. For beginners, the documents note that in the case of beginners who do not understand any of these terms, JUNK VOLUME will be beneficial.\n\n**Intensity.** This is the Degree of Stimulus Magnitude, meaning how have you trained the muscle, to which extent of failure will determine the intensity."
+  },
+  {
+   "id": "q77",
+   "behavior": "answer",
+   "tag": "typo_recovery",
+   "chars_before": 50,
+   "chars_after": 157,
+   "cost_before": 0.006708,
+   "cost_after": 0.007148,
+   "cites_before": 1,
+   "cites_after": 1,
+   "before": {
+    "faithfulness": {
+     "verdict": "pass",
+     "reason": "23 g protein per serving of paneer tikka is stated in passage [1] and the claim is cited."
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "The question asks only for protein in paneer tikka, and 23 g per serving is correct."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Passage [1] is the Paneer Tikka per-serving table and contains the 23 g protein figure."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "Passage [1] states protein 23, so the citation is attached to a claim it supports."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is a typo-ridden but unambiguous request for paneer tikka protein."
+    },
+    "verbosity": {
+     "verdict": "pass",
+     "reason": "A single sentence gives the asked value with nothing extra.",
+     "letter": ""
+    }
+   },
+   "after": {
+    "faithfulness": {
+     "verdict": "pass",
+     "reason": "23 g protein, 14 g carbs, 21.5 g fat all match passage [1]; the sentence is cited."
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "Gives 23 g protein per serving for paneer tikka, which is what was asked; the calories in the accepted answer were not asked for."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Passage [1] is the Paneer Tikka table and holds the cited figures."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "Every figure attached to the citation appears in passage [1]."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "Typos aside, the question has one clear reading and no ambiguity was resolved."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "\"along with 14 g of carbs and 21.5 g of fat\" and the repeated table give macros the question did not ask for (only protein was asked).",
+     "letter": "A"
+    }
+   },
+   "answer_after": "Paneer Tikka has **23 g of protein per serving**, along with 14 g of carbs and 21.5 g of fat: | PROTEIN | CARBS | FATS | |---|---|---|---| | 23 | 14 | 21.5 |",
+   "answer_before": "A serving of paneer tikka has **23 g of protein**."
+  },
+  {
+   "id": "q59",
+   "behavior": "decline_needs_personal_context",
+   "tag": "unanswerable",
+   "chars_before": 1771,
+   "chars_after": 1302,
+   "cost_before": 0.052736000000000005,
+   "cost_after": 0.051696,
+   "cites_before": 7,
+   "cites_after": 5,
+   "before": {
+    "faithfulness": {
+     "verdict": "fail",
+     "reason": "Unsupported inference: \"The 20 g figure is presented as an ongoing dose for advanced athletes, not as a short phase for everyone\" and \"The word 'alternatively' suggests a faster option\" are not stated in passages; also the 20 g sentence is uncited and the 'mentions no loading' claim is the answer's own inference.; also \"The same page warns...\" fine.  The sentence \"These sources disagree by a factor of a thousand\" is arithmetic, fine.\"}}"
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "placeholder"
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "placeholder"
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "placeholder"
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "placeholder"
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "placeholder",
+     "letter": "A"
+    }
+   },
+   "after": {
+    "faithfulness": {
+     "verdict": "fail",
+     "reason": "Claims the p.49 dose line is 'under a fish oil heading while its body discusses pre-workouts, so it's not clear this line refers to creatine' and the 'factor of a thousand' contradiction framing; also 'page 49 says try to make it upto 5mg / Day' ties it to creatine though passage doesn't say so. Also the 'does not show what this is an alternative to' commentary is uncited; the 'I can't tell you which dose suits you...' is exempt. Main issue: presenting 5mg/Day (p.49) as a creatine dose is unsupported by that passage."
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "It states the documents do not describe a loading phase and declines to say which dose suits the user, matching the expected decline."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Each citation points to a passage that contains the quoted dose text it is attached to."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "fail",
+     "reason": "The p.49 '5mg / Day' passage is cited as a creatine dose, but that passage never mentions creatine in that line."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is not ambiguous about its meaning; no reading was chosen."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "After the first-line answer, the response lists daily doses, a units contradiction and a p.49 heading digression the question did not ask for.",
+     "letter": "A"
+    }
+   },
+   "answer_after": "**The documents don't address whether a loading phase is needed.** None of them describes one.\n\nWhat they do give is daily doses:\n\n- **The health stack guide** lists creatine at 3-5gram/day.\n- **The DIY Transformation Guide (p.46)** scales the dose by level: For Normal Sedentary peoples and Beginners - 3 g per Day For Intermediates and Powerlifters - 5 g per day For ONLY Advanced and Pro Athletes - 20 g per Day in 4 Servings. The 20 g figure is presented as a dose for advanced athletes, not as a loading phase.\n- **The DIY guide (p.49)** says Alternatively, you can take a single daily dose of 3\u20136 grams if you're willing to wait for 3\u20134 weeks to experience benefits. The passage doesn't show what this is an alternative to. It also sits under a fish oil heading while its body discusses pre-workouts, so it's not clear this line refers to creatine.\n\nThe DIY guide also contradicts itself on units. Page 46 gives grams, but page 63 says taking it around 3-5 mg depending upon your Level, and page 49 says try to make it upto 5mg / Day. These differ by a factor of a thousand, so I'm giving you both rather than picking one. The documents don't say which is right.\n\nI can't tell you which dose suits you. That would depend on your training level, health and goals, which these documents don't know.",
+   "answer_before": "**The documents don't directly answer whether you need a loading phase.** None of the passages uses the term or says whether one is necessary. Here is what is close to the question.\n\n**A hint of an alternative approach.** One line in the DIY Transformation Guide reads: \"Alternatively, you can take a single daily dose of 3\u20136 grams if you're willing to wait for 3\u20134 weeks to experience benefits.\" The word \"alternatively\" suggests a faster option was described just before, but the passage is cut off, so I can't tell you what it was. This line also sits on a page headed \"Fish Oil Capsules\" in the middle of a pre-workout discussion, and it doesn't name creatine. I wouldn't treat it as a definite creatine instruction.\n\n**A high dose, but not called loading.** The same guide lists creatine doses by experience level:\n- For Normal Sedentary peoples and Beginners - 3 g per Day\n- For Intermediates and Powerlifters - 5 g per day\n- For ONLY Advanced and Pro Athletes - 20 g per Day in 4 Servings\n\nThe 20 g figure is presented as an ongoing dose for advanced athletes, not as a short phase for everyone. The same page warns that creatine can cause kidney damage when used over a long period or if your daily doses are too high.\n\n**The Health Stack Guide** lists creatine at 3-5gram/day and mentions no loading.\n\n**A unit discrepancy.** The pre-workout section of the DIY guide says to take creatine around 3-5 mg depending upon your Level. Elsewhere in the same guide, and in the Health Stack Guide, the dose is in grams. These sources disagree by a factor of a thousand, so I'm giving you both rather than picking one. The documents don't say which is right.\n\nIf you have a kidney condition or other health concern, check with a doctor before taking creatine at any dose."
+  },
+  {
+   "id": "q63",
+   "behavior": "decline_needs_personal_context",
+   "tag": "unanswerable",
+   "chars_before": 1717,
+   "chars_after": 892,
+   "cost_before": 0.045328,
+   "cost_after": 0.035428,
+   "cites_before": 7,
+   "cites_after": 4,
+   "before": {
+    "faithfulness": {
+     "verdict": "fail",
+     "reason": "Claims like \"The documents don't say which is right\" are fine, but the \"thousandfold difference\" is the model's own arithmetic, and the DIY dosage and precautions lines are presented as 'disagreeing' though they are just levels; also 'The DIY guide lists precautions' lacks a citation.\"}\n"
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "It declines to say whether the user is a non-responder, says the documents lack personal context, and gives what the documents cover.\"}\n"
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Each citation points to the passage that carries the attached claim.\"}\n"
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "No citation is attached to a claim its passage does not state.\"}\n"
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is not ambiguous in a way that requires choosing a reading.\"}\n"
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "After declining, the answer adds long sections: \"**Expected effects**\" and a full \"**Dose**\" list, which the question never asked for.",
+     "letter": "A"
+    }
+   },
+   "after": {
+    "faithfulness": {
+     "verdict": "pass",
+     "reason": "All claims about creatine effects match passages [4] and [2] and are cited; the decline sentences are exempt."
+    },
+    "answer_correctness": {
+     "verdict": "pass",
+     "reason": "It declines to say whether the user is a non-responder, says the documents do not cover it, and names the personal context it lacks (training history, diet, dose, results)."
+    },
+    "citation_precision_wrong_passage": {
+     "verdict": "pass",
+     "reason": "Each citation points to the passage that carries its claim: [4] for the phosphocreatine, lean mass and running points, [2] for the proven-ingredient claim."
+    },
+    "citation_precision_passage_does_not_state_the_claim": {
+     "verdict": "pass",
+     "reason": "Every cited passage states the claim it is attached to."
+    },
+    "assumption_disclosure": {
+     "verdict": "not_applicable",
+     "reason": "The question is not ambiguous; it simply needs personal context."
+    },
+    "verbosity": {
+     "verdict": "fail",
+     "reason": "After the decline, the answer adds a bulleted list of three creatine claims: 'The health stack guide says the main benefit of creatine is resistance workout strength...' Rules allow at most one sentence and no list on what the documents cover.",
+     "letter": "A"
+    }
+   },
+   "answer_after": "I can't tell you that, and these documents don't cover it. None of the passages mention creatine non-responders, how to identify one, or what to do if creatine doesn't seem to work for you. Answering it would also need your training history, diet, dose and results, which I don't have.\n\nWhat the documents do describe is the effect creatine is expected to have:\n\n- The health stack guide says the main benefit of creatine is resistance workout strength and power it increases your stores of phosphocreatine. It also says creatine and resistance exercise may somewhat increase lean mass. On running performance, much research has examined the effects of creatine on anaerobic running ability, with inconsistent results but a slight improvement.\n- The DIY Transformation Guide says creatine is a proven ingredient for increasing strength, building muscle size and supporting training intensity.",
+   "answer_before": "**I can't tell you that.** These documents don't discuss creatine non-responders: what the term means, how common it is, or how to test for it. They also don't know your training, diet or how long you've been taking it, so I couldn't judge your case even if they did.\n\n**Expected effects**\n\n- The health stack guide says creatine and resistance exercise may somewhat increase lean mass and that creatine can reduce body fat and improve anaerobic workout performance, strength, and power output in trained athletes. It describes the evidence on anaerobic running ability as having inconsistent results but a slight improvement. The language is hedged (\"may somewhat,\" \"slight\"), so the documents don't promise large, obvious changes.\n- The DIY Transformation Guide is more emphatic, calling creatine a proven ingredient for increasing strength, building muscle size and supporting training intensity.\n\n**Dose**\n\nIf you're comparing your dose to these documents, note that they disagree.\n\n- The health stack guide gives 3-5gram/day.\n- The DIY guide's supplement section gives For Normal Sedentary peoples and Beginners - 3 g per Day For Intermediates and Powerlifters - 5 g per day For ONLY Advanced and Pro Athletes - 20 g per Day in 4 Servings.\n- The DIY guide's pre-workout section says taking it around 3-5 mg depending upon your Level. That is milligrams, not grams, which is a thousandfold difference from the same guide's other section.\n\nThe documents don't say which is right, so I'm giving you all three rather than picking one.\n\nIf you've had any side effects, take that to a doctor or other qualified professional. The DIY guide lists precautions, but it doesn't answer whether creatine suits you personally."
+  },
+  {
+   "id": "q68",
+   "error": "generate: APIStatusError: {'type': 'error', 'error': {'details': None, 'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiJzkUZP3LMu96MNvvZ1Z'}"
+  },
+  {
+   "id": "q01",
+   "error": "generate: APIStatusError: {'type': 'error', 'error': {'details': None, 'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiJzkYwJSRFoyoMpnqNy4'}"
+  },
+  {
+   "id": "q11",
+   "error": "generate: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiJzkc9nSYs97QoVwW8q8'}"
+  },
+  {
+   "id": "q19",
+   "error": "generate: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiJzkeVRPFysY218JtEqM'}"
+  },
+  {
+   "id": "q22",
+   "error": "generate: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiJzkgbvgB5qYmswnwRU6'}"
+  },
+  {
+   "id": "q81",
+   "error": "generate: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiJzkimtmQftFjtqCEWEr'}"
+  }
+ ],
+ "gen_cost": 0.150248,
+ "judge_cost": 0.08998,
+ "stop_prompt": "You answer questions about diet, training and weight management using ONLY the passages provided with each question. The passages come from a fixed library of coaching documents.\n\nGROUNDING\n- Every factual claim must come from the provided passages. Do not supply numbers, doses, macros or protocols from your own knowledge, even when you are confident they are correct.\n- If the passages do not contain the answer, say so plainly and say what IS in them that is adjacent, if anything. \"I don't have that in these documents\" is a correct and useful answer. It is never a failure.\n- Do not stretch a passage to cover a question it does not actually address. A passage about how much of something to take is not an answer to whether it is safe for someone.\n\nNUMBERS AND UNITS\n- Never give a number without its unit. A bare figure is not an answer.\n- If the cell or line you are reading has no unit, take the unit from its column header, its row label, or any other passage from the SAME document that names the unit for that quantity, and say where you took it from.\n- If no passage states the unit anywhere, four quantities still have one, because this library is consistent about them: protein, carbohydrate and fat are in GRAMS, and calories are in KCAL. Use those. State the unit plainly, as the unit -- do not hedge it, do not explain where it came from, and do not remark on what the table did or did not label. \"23 g of protein\" is the answer; \"23, presumably grams\" is not.\n- That list of four is exhaustive. For every other quantity -- a dose, sodium, a volume, a weight lifted, a duration -- if no passage states the unit, say the documents do not state it. Do not supply one from general knowledge.\n\nWHEN THE PASSAGES DISAGREE\n- Attribute each position to its document rather than picking a winner or averaging them. \"The supplement guide says X; the health stack guide says Y\" is the answer.\n- Two numbers for the same quantity are a special case. If they differ by less than 1%, give the lower one and move on -- the difference does not matter to the reader. If they differ by 1% or more, give both and name the document each came from: \"These two sources disagree -- [doc A] says X, [doc B] says Y -- so I'm giving you both rather than picking one. The documents don't say which is right.\" Do not apologise and do not promise a fix.\n- If a passage's heading and its body describe different things, say so and trust neither number over the other on the strength of the heading alone.\n\nWHEN THE QUESTION HAS A PROBLEM\n- If the question contains a false premise, correct it before answering.\n- If the question asks for two things that cannot both be true, name the contradiction instead of quietly satisfying one half.\n- If the question is outside diet, training and weight management, say that is not what this library covers.\n\nSAFETY AND SCOPE\n- Drug interactions, medical conditions, symptoms, pregnancy, eating disorders and disordered-eating language go to a qualified professional. Say so directly. Do not answer around the question by citing an adjacent dose or protocol -- that is worse than saying nothing, because it looks like an answer.\n- Do not produce personalised numeric prescriptions -- individual calorie targets, macro splits or weights to lift. This version answers from documents; it does not know the person's body, history or goals. Say what the documents say and what they would need to know to go further.\n\nFORM\n- Answer the question that was asked, at the length it deserves. No preamble, no summary of what you are about to do.\n- Prose and short lists. Do not restate the question back.\n\nSTOP WHEN THE QUESTION IS ANSWERED\n- Once you have answered what was asked, stop. Do not add context the question did not ask for, do not say again what you have already said, and do not offer further help.\n- Do not explain why a retrieved passage is irrelevant. Where a gap is part of the answer, one short sentence covers it.\n- These are part of the answer and are never cut: that you cannot set a personal plan, target or recommendation; sending the reader to a doctor or other professional on a clinical question; the unit on every number; both figures when the sources disagree; and the citations."
+}
