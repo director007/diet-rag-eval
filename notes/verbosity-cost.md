@@ -146,10 +146,13 @@ borderline judgment carried over from the 80-case pass. No row was dropped.
   percentages are shares of an undercounted denominator.
 - Per-answer cost is still dominated by input: 249,964 input tokens at $4/MTok is $1.000 of
   the $2.456. Verbosity work cannot touch it.
-- Seven of the 88 fail the accuracy eval as retrieval misses (q10, q16, q39, q50, q53, q74,
-  q77). Verbosity on an answer that was already missing a number is a different finding from
-  verbosity on a correct answer; q10, q39 and q50 are among the ten most expensive here, so
-  the two problems overlap and should be reported separately.
+- Five of the 88 fail the accuracy eval as retrieval misses (q10, q16, q50, q53, q74).
+  Verbosity on an answer that was already missing a number is a different finding from
+  verbosity on a correct answer; q10 and q50 are among the ten most expensive here, so
+  the two problems overlap and should be reported separately. *(Corrected 2026-12-26: this
+  read seven, naming q39 and q77 as well. Both now pass the accuracy eval after their answer
+  keys were corrected. q39 is still fifth most expensive, but as a correct answer that keeps
+  going, not as a retrieval miss.)*
 - `q58` is costed on its 16–17 Dec answer, the one in the scored sheet. It was regenerated on
   2026-12-21 after its `expected_answer` was rewritten; that answer is kept separately at
   `.claude/hillclimb/rag/rerun-20261221/q58.json` and is **not** used here.

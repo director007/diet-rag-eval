@@ -970,8 +970,10 @@ and the old cache correctly became unreachable.
 ## What is NOT settled, and it is the only thing left
 
 **"Ensure that all the conflicting values become part of the context window" is retrieval
-work, and it is now the blocker on all seven remaining failures** — every one of them reads
-`OWNER: RETRIEVAL`.
+work, and it is now the blocker on all five remaining failures** — every one of them reads
+`OWNER: RETRIEVAL`. *(This read "all seven" until 2026-12-26; q39 and q77 came off the list
+when their answer keys were corrected. The claim itself is unchanged — all five that remain
+are retrieval's.)*
 
 On q39 specifically: *"the retrieval of 19.14 should not have happened for dal palak
 khichdi, if it was for paratha"* — no retriever can know that. The p.39 heading **says**
@@ -1275,23 +1277,27 @@ should be pushed.
 
 | Metric | Value | n | Note |
 |---|---|---|---|
-| passes the verbosity rubric | **5 of 88** | 88 | q04, q42, q49, q57, q77 |
-| fails, letter A — facts not asked for | 73 | 83 | |
-| fails, letter B — said again | 5 | 83 | |
-| fails, letter E — offers | 3 | 83 | |
-| fails, letter C — unasked advice | 2 | 83 | |
+| passes the verbosity rubric | **5 of 88** | 88 | q04, q42, q49, q57, q77. **Superseded 2026-12-26: 2 of 88** — q04 and q77. q42, q49 and q57 were re-marked pass→fail on 2026-12-23 under the dependency ruling. Correct as recorded for the 20–21 Dec scoring. |
+| fails, letter A — facts not asked for | 73 | 83 | **Superseded 2026-12-26: 75 of 86** |
+| fails, letter B — said again | 5 | 83 | **Superseded 2026-12-26: 6 of 86** (q57) |
+| fails, letter E — offers | 3 | 83 | unchanged at 3 of 86 |
+| fails, letter C — unasked advice | 2 | 83 | unchanged at 2 of 86 |
 | fails, letter D — misplaced safety text | 0 | 83 | never fired across 88 answers |
-| letter A's share of the extra tokens | **92%** | 83 | |
-| extra text as a share of answer cost | **29.2%** | 88 | |
+| letter A's share of the extra tokens | **92%** | 83 | **Superseded 2026-12-26: 90.1%** over 86 failures |
+| extra text as a share of answer cost | **29.2%** | 88 | **Superseded 2026-12-26: 30.46%**, recomputed over 86 failures |
 | scored "borderline" | 4 | 83 | q14, q37, q69, q76 |
 
 **Letter A is not merely the most common failure, it is the whole bill.** Seventy-three of the
 eighty-three fails, and 92% of the extra tokens, sit in one category: facts the question did
-not ask for. A prompt change aimed at verbosity should be aimed there and nowhere else. The
+not ask for. *(Superseded 2026-12-26: 75 of 86 and 90.1%. The conclusion is unchanged — A is
+still nine-tenths of the bill — but these two figures should not be quoted; see
+`notes/verbosity-cost.md`.)* A prompt change aimed at verbosity should be aimed there and nowhere else. The
 four borderline rows were scored on judgment against the rubric's hard-call clause and are
 reported separately because they are where a second scorer would most likely disagree.
 
-**Cost: $940 to $2,450 a month at 10,000 answers a day.** The range is not a confidence
+**Cost: $940 to $2,450 a month at 10,000 answers a day.** *(Superseded 2026-12-26: $990 to
+$2,550, recomputed over 86 failures. The unresolved question below is what makes it a range,
+and it is still unresolved.)* The range is not a confidence
 interval; it is one unresolved question. Extended thinking is on for this config, and thinking
 tokens bill as output without ever appearing in the answer text — roughly 62% of the recorded
 output tokens are thinking rather than prose. The low figure charges the extra text for its own

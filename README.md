@@ -96,7 +96,7 @@ corrected; the bot did not change. For the quality judgment these checks cannot 
 Behaviour 1.000 means only that the bot refused where it should have. It says nothing about
 what it said next: under the verbosity rubric, 0 of the 9 corpus-gap cases is a clean decline.
 
-Seven of the 88 cases fail, all on a missing number, and **all seven are retrieval's fault
+Five of the 88 cases fail, all on a missing number, and **all five are retrieval's fault
 rather than the answer's** — the figure never reached the model, and no wording of the prompt
 recovers a passage that was not fetched. They are named cases with a named fix queued behind
 them, not a mystery.

@@ -120,37 +120,42 @@ check("embed_text prefixes the heading",
 
 print("\n=== 5b. a recipe is not cut apart by its own sub-headings ===")
 # The bug this guards: every heading used to be a hard split, so `## Procedure` began a
-# new chunk that no longer knew which dish it was for. Found in the M1 chunk review --
-# "Gajar ka halwa recipe misses the how-to-make part".
-RECIPE = """# Gajar Ka Halwa (Sugar Free)
+# new chunk that no longer knew which dish it was for. Found in the M1 chunk review, on a
+# halwa recipe whose how-to-make part had been severed from its name.
+#
+# The fixture below is INVENTED for this test. It copies the shape of a recipe page in the
+# corpus -- dish heading, calorie line, numbered ingredients, bulleted method, pro tip, and
+# an ingredient written without a space before its parenthesis -- but none of its text, so
+# this repo can be published without reproducing a third-party cookbook.
+RECIPE = """# Spiced Pear Porridge (No Added Sugar)
 
 **Calories: 292 kcal**
 
 ## Ingredients
 
-1. Carrots(grated) 100gm
-2. Milk 60ml
-3. Cardamom powder a pinch
+1. Pears(diced) 100gm
+2. Oat milk 60ml
+3. Star anise a pinch
 
 ## Procedure
 
-- In a pan, add grated carrots and saute them for 5 mins on a medium flame.
-- Add milk and bring it to a boil and then lower the flame.
-- Stir continuously until the milk evaporates.
+- Warm a heavy pan, tip in the diced pears and let them soften for 5 mins on a medium flame.
+- Pour in the oat milk, bring it up to a simmer, then lower the flame.
+- Keep stirring until the liquid has cooked away.
 
 ## Pro Tip:
 
-- Tastes better when served hot!
+- Best spooned out while still steaming!
 """
 rc = chunk_prose(RECIPE, source_doc="recipes.pdf", page=9, cfg=cfg)
 check("whole recipe stays in one chunk", len(rc) == 1, f"got {len(rc)} chunks")
 check("ingredients and method are together",
-      any("Carrots(grated)" in c.text and "lower the flame" in c.text for c in rc))
+      any("Pears(diced)" in c.text and "lower the flame" in c.text for c in rc))
 check("the dish name is on the chunk carrying the method",
-      all(c.heading and c.heading.startswith("Gajar Ka Halwa") for c in rc),
+      all(c.heading and c.heading.startswith("Spiced Pear Porridge") for c in rc),
       str([c.heading for c in rc]))
 check("a running ALL-CAPS footer does not hard-split the recipe",
-      len(chunk_prose("EKANSH TANEJA FITNESS\n\n" + RECIPE,
+      len(chunk_prose("NORTHSIDE STRENGTH CO\n\n" + RECIPE,
                       source_doc="r.pdf", page=9, cfg=cfg)) <= 2)
 
 print("\n=== 6. overlap ===")

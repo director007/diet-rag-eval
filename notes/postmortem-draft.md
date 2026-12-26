@@ -188,7 +188,7 @@ had been treating two genuinely different setups as the same one.
 | 5 | **The plan was written before anyone looked inside the PDFs** | OCR, broken tables and cover-page-only documents all arrived after the estimates existed |
 | 6 | **Decisions were left open, and one ruling never reached the code** | The 1% rule lived only in the spec for six days; two DECIDE calls are still unruled |
 | 7 | **Nobody outside the project ever used it** | The answer key tests the easy questions; real use asks the hard ones |
-| 8 | **Over-talking was measured only after real use had closed** | 5 of 88 answers pass a verbosity rubric; the extra text is 29.2% of answer cost |
+| 8 | **Over-talking was measured only after real use had closed** | 2 of 88 answers pass a verbosity rubric; the extra text is 30.5% of answer cost |
 | 9 | **The personal-limit line is missing on clinical questions** | 10 of 33 personal questions never say the bot cannot set a personal plan — three of them clinical |
 
 ### 4. The baseline was measured before the answer key was signed off
@@ -389,12 +389,12 @@ and they are one person's.
 The largest failure class M7 produced — answers that are correct and then keep going — was
 named during real use and not quantified until **2026-12-20**, two weeks after real use closed.
 Scored by hand against a one-line rubric (*draw a line under the last sentence needed to answer
-the question*), **5 of the 88 answers pass**. Of the 83 failures, 73 are letter A — facts the
-question did not ask for — and that single category carries **92% of the extra output tokens**.
+the question*), **2 of the 88 answers pass**. Of the 86 failures, 75 are letter A — facts the
+question did not ask for — and that single category carries **90% of the extra output tokens**.
 The eight corpus-gap cases added on 2026-12-21 are the worst in the set: 8 of 8 fail, all
 letter A, and 86% of each answer is extra on average.
 
-The extra text is **29.2% of what an answer costs**, or roughly **$940 to $2,450 a month at
+The extra text is **30.5% of what an answer costs**, or roughly **$990 to $2,550 a month at
 10,000 answers a day**. That is a range rather than a figure because extended thinking bills as
 output without appearing in the answer text, and it is not yet known whether a shorter answer
 also thinks less.
@@ -404,6 +404,16 @@ inter-rater agreement to quote; what exists instead is a 10-case calibration che
 **agreed on 7 of 10** with the same person's earlier free-text verdicts. And **4 rows were
 scored "borderline"** under the rubric's hard-call clause — the rows where a second scorer
 would be most likely to disagree.
+
+**Figures corrected 2026-12-26.** This section first recorded 5 of 88 passing, 73 of 83
+failures as letter A at 92.0% of the extra bill, 29.2% of answer cost and $940 to $2,450 a
+month. Three rows were re-marked pass→fail on 2026-12-23 under the dependency ruling (q42 and
+q49, where the extra line answers a dependency the question itself raises, and q57, already
+marked a fail on the score sheet), which took passes from 5 to 2 and failures from 83 to 86.
+The cost was then recomputed over those 86: letter A is 75 of 86 and 90.1%, letter B rose from
+2.2% to 4.3%, and the share of answer cost went to 30.46%. The two p50 per-answer savings in
+`notes/verbosity-cost.md` are **not** recomputed and are marked so there. The 2026-12-20 date
+above is when the hand scoring happened, and is unchanged.
 
 > **Draft mitigation.** Write the quality rubric in the same milestone that first logs the
 > failure class, rather than two weeks after use ends, and score a calibration sample before
