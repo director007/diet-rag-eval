@@ -1240,7 +1240,7 @@ $2.4559.
 |---|---|---|---|---|
 | Generation | behaviour (refused vs answered) | **1.000** | 88 | 0 wrong; null floor now 30% |
 | Generation | `decline_gap_general` row | **1.000** | 9 | promoted 2026-12-21; measured, not gated (n < 10) |
-| Generation | failing cases | 7 of 88 | 88 | q10, q16, q39, q50, q53, q74, q77 — unchanged, all `OWNER: RETRIEVAL` |
+| Generation | failing cases | 7 of 88 | 88 | q10, q16, q39, q50, q53, q74, q77 — unchanged, all `OWNER: RETRIEVAL`. **Superseded 2026-12-23: 5 of 88** — q39 and q77 now pass, because their answer keys demanded a figure the question never asked for and were corrected. The remaining five are q10, q16, q50, q53, q74. This row was correct for `b35597c6f678` and is left as recorded. |
 | Generation | citations resolve | 1.000 | 88 | 8.3 citations/answer |
 | Generation | share of answer text cited | 0.370 | 88 | was 0.373 over 80 |
 | Generation | numeric, with units / all | 0.888 / 0.741 | 27 | unchanged; the 8 new cases carry no expected numbers. **Superseded 2026-12-23: 0.925 / 0.815** after the answer-key corrections -- see the M8 section. The figures in this row were correct for `b35597c6f678` and are left as recorded. |

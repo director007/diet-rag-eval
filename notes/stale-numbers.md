@@ -3,6 +3,10 @@
 **Written 2026-12-17. Re-audited 2026-12-22, after the golden set grew from 80 to 88 and two
 README figures were corrected. Read-only audit: nothing in the files below was edited by it.**
 
+> **Filename note, 2026-12-26.** `README-draft.md` was renamed to `README.md` on that
+> date. Rows below naming the old filename are left as recorded -- they are an audit of
+> what that file said at the time, and rewriting them would falsify the record.
+
 This is an inventory, not a correction. Every row names a number that appears in a note, a
 spec document or the eval code, and says what the source actually reports.
 

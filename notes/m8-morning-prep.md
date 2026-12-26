@@ -23,6 +23,8 @@
 > touched; section 4 is PROPOSED text, not an applied edit. No paid API call was made for this
 > file. Everything below is computed from the committed run, not recalled.
 >
+> **Filename note, 2026-12-26.** `README-draft.md` was renamed to `README.md` on that date.
+>
 > Source of every number here: `.claude/hillclimb/rag/judge-20261223-005343.jsonl`
 > (judge key `3e3dd81e41c3`, 86 of 88 cases, $1.0910). **Note:** the brief named key
 > `7dcc580fbb3e` as "tonight's full round" — that is the 16-case run that stopped when the API

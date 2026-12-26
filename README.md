@@ -174,20 +174,18 @@ have been unable to define its own vocabulary.
 scatter handed to the model as evidence it weighs rather than a rule that fires before it
 reads.**
 
-**3. A cheap keyword grader for *which kind* of refusal.** The bot distinguishes nine
-behaviours, three of which are different flavours of refusal — "the documents don't cover
-it", "I can't answer this about *you*", "this needs a doctor". Telling those apart from the
-text is reading comprehension, and a pattern matcher attempting it produces brittle keyword
-rules wearing a metric's clothing: numbers that look like measurement and are not. One
-fine-grained check was kept, because it is genuinely pattern-matchable and catches a failure
-already ruled unacceptable — a bot that defers to a doctor and then quotes the dose anyway.
-→ **Not built: the nine-way classifier. The free check answers only "did it refuse or did it
-answer", and the rest waits for a judge.**
+**3. A cheap keyword grader for *which kind* of refusal.** Every test question carries a label
+saying how the bot should behave — nine labels in all, and four of them are different reasons
+to refuse: the documents don't cover it, it's a personal target the bot can't set, it needs a
+doctor, or it isn't about diet and training at all. Sorting an answer into the right one of
+those means reading it for meaning, and a keyword matcher attempting it produces brittle rules
+wearing a metric's clothing: numbers that look like measurement and are not. One fine-grained
+check was kept, because it is genuinely pattern-matchable and catches a failure already ruled
+unacceptable — a bot that defers to a doctor and then quotes the dose anyway.
+→ **Not built: the checker that sorts an answer into one of the nine labels. The free check
+answers only "did it refuse, or did it answer", and which kind of refusal went to the judge.**
 
-## Still unmeasured, and why
-
-**The faithfulness judge (M8) does not exist yet. Until it does, the central claim of this
-product is unverified.**
+## What the free checks miss, and what the judge does about it
 
 Everything measured above is free and deterministic, which is why it exists first — but free
 checks can only see structure, not meaning. They can confirm a citation resolves to real
@@ -195,8 +193,14 @@ text; they cannot confirm it supports the sentence it is attached to (R2). They 
 sentences with no citation; they cannot tell whether an uncited sentence came from a document
 or from the model's own memory (R1, R5). They cannot see an unstated assumption (R6) at all.
 
-The gap this leaves is not hypothetical, and the largest piece of it has now been measured by
-hand rather than by a judge — one human scorer, one line of rubric (draw a line under the last
+**That is what the judge is for, and it now covers all four.** `eval/judge.py` reads its
+criteria from `eval/rubric.md` at run time and returns a pass or fail per criterion per
+answer: faithfulness (R1, R5), citation precision split in two — wrong passage, and passage
+does not state the claim (R2) — assumption disclosure (R6), answer correctness, and verbosity.
+It has run over all 88 answers; the write-up is the M8 section of `eval/eval-spec.md`.
+
+The largest single gap was measured by hand FIRST, and that is what makes the judge worth
+anything — one human scorer, one line of rubric (draw a line under the last
 sentence needed to answer the question), and 7 of 10 agreement with that same person's earlier
 verdicts on a blind calibration set. **Only 2 of the 88 answers pass it** (q04 and q77): 75 of
 the 86 failures are facts nobody asked for, 6 are the answer said again, 3 are offers of
@@ -208,6 +212,24 @@ is not yet known
 whether a shorter answer also thinks less. **So cutting the over-talk is the next generation
 change, and it counts as done when recorded `output_tokens` per answer falls — not when the
 prose reads tighter.**
+
+## Still unmeasured, and why
+
+Four things the judge does not settle:
+
+1. **Faithfulness is a range, not a number.** Four rounds over the same saved answers, with
+   byte-identical rules for the first three, returned 27, 24, 33 and 26 passes of 88 — about
+   19% of answers change verdict between runs. Quote it as 0.29–0.38, or not at all.
+2. **No criterion checks that a required line is PRESENT.** A personal-target refusal can
+   disappear from an answer and answer correctness still passes it. Found by experiment, not
+   by the eval.
+3. **Assumption disclosure rests on 10 cases**, the other 78 being not-applicable. 0.400 is
+   provisional.
+4. **Refusals are checked for *whether* the bot refused, not *why*.** Each question carries a
+   label for how it should behave, and four of those labels are different reasons to refuse.
+   The free check only asks whether a refusal happened at all — so if the bot says "the
+   documents don't cover that" where it should have said "I can't set a personal target for
+   you", the check still passes. The judge reads for the reason; no cheap check does.
 
 One finding from that scoring is not about length at all. Of the 33 questions that ask for
 something personal, 10 never say the bot cannot set a personal plan or target, and **three of
